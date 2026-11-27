@@ -1,0 +1,1 @@
+Put in copper's measured resistivity, and tau comes out at about two point five times ten to the minus fourteen seconds.

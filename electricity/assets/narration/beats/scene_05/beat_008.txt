@@ -1,0 +1,1 @@
+Apply an electric field, and their average motion picks up a tiny bias along the wire. That average is the drift velocity.

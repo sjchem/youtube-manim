@@ -1,0 +1,1 @@
+Electrons can exchange energy and crystal momentum with phonons. Heat a metal, and there are more of them, so the resistivity of copper rises.

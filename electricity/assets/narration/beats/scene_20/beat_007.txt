@@ -1,0 +1,1 @@
+In this ideal coaxial cable, the energy flows through the insulating gap between the conductors. Real conductors also absorb some energy because they have resistance.

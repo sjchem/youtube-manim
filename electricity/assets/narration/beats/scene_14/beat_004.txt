@@ -1,0 +1,1 @@
+Each one leaves behind an empty state in the valence band: a hole. Neighboring electrons can shift into it, so the hole moves, and it behaves like a positively charged carrier.

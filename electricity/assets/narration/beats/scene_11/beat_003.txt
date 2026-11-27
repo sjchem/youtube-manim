@@ -1,0 +1,1 @@
+Electrons are fermions, with spin one half. So one spatial orbital can hold two electrons, one spin up and one spin down. Never a third.

@@ -1,0 +1,1 @@
+Now consider alternating current. In a direct current circuit, the electrons keep a steady average drift in one direction. In an alternating current circuit, that drift keeps reversing.

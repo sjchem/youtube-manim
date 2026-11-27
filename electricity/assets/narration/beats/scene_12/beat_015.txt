@@ -1,0 +1,1 @@
+Conductivity needs electrons. But it also needs available quantum states.

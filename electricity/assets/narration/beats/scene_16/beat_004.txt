@@ -1,0 +1,1 @@
+Drude's model gives a first answer. Sigma equals n e squared tau over m, where tau is the characteristic time between momentum-scrambling collisions.

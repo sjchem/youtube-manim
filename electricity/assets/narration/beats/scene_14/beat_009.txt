@@ -1,0 +1,1 @@
+Replace a few silicon atoms with phosphorus. Phosphorus has five valence electrons, one more than its four bonds need. That extra electron is easily freed into the conduction band. This is n-type silicon.

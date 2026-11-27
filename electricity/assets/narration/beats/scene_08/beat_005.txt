@@ -1,0 +1,1 @@
+But it failed elsewhere. A classical gas of electrons should soak up plenty of heat. Real metals barely notice their electrons when heated. At room temperature, the electrons' share of the heat capacity is only about one percent of the classical prediction.

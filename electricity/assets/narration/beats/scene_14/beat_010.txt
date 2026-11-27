@@ -1,0 +1,1 @@
+Replace a few with boron instead. Boron has only three. It leaves a bond one electron short, which can capture an electron from a neighbor, creating a hole. This is p-type silicon.

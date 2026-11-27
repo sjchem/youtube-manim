@@ -1,0 +1,1 @@
+Conductivity depends on both kinds of carriers. Sigma equals e times n mu n plus p mu p.

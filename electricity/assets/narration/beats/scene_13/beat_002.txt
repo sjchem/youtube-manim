@@ -1,0 +1,1 @@
+In a metal like copper, silver or aluminum, the Fermi level falls inside an allowed band, or bands overlap. Either way, empty states sit right above the filled ones.

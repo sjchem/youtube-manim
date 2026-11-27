@@ -1,0 +1,1 @@
+The change spreads out from the switch, along the wires and through the space around them, at a speed set by the circuit's geometry and materials.

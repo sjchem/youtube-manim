@@ -1,0 +1,1 @@
+Instead of a miniature planet orbiting a nucleus, an electron's state is described by a wavefunction, psi. Its squared magnitude gives a probability density: where the electron is likely to be found.

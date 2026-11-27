@@ -1,0 +1,1 @@
+The function u has the same periodicity as the lattice. The exponential is a traveling wave. Together, they make a wave that carries the crystal's pattern along with it.

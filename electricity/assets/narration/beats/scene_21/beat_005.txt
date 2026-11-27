@@ -1,0 +1,1 @@
+Notice that the circuit fields can be steady. This energy flow does not require a freely propagating radiation wave, even though a hot resistor may also emit thermal radiation.

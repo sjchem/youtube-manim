@@ -1,0 +1,1 @@
+In a steady circuit, the field energy doesn't change. So all the energy flowing in through the surface becomes heat. Exactly I squared R.

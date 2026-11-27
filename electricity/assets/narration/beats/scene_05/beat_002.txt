@@ -1,0 +1,1 @@
+Picture a surface cutting across a wire. Current is the rate at which charge crosses that surface. I equals d Q by d t.

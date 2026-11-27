@@ -1,0 +1,1 @@
+Add up all the velocities, and they cancel. The average velocity is zero, so the net current is zero.

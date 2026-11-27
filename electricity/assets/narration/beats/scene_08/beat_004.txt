@@ -1,0 +1,1 @@
+It worked surprisingly well. It linked conductivity to the density of electrons, and to how often they scatter.

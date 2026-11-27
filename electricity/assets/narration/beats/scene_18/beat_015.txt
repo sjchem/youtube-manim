@@ -1,0 +1,1 @@
+So now we know how electrons carry current, and why materials resist it. But our first mystery remains. If electrons drift so slowly, how does electrical energy travel so fast?

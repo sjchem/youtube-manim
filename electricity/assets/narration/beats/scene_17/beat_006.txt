@@ -1,0 +1,1 @@
+Now we can see where the heat comes from. The power delivered to a resistor is P equals I V. Or, using Ohm's law, I squared R.

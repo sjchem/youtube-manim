@@ -1,0 +1,467 @@
+{
+  "01": {
+    "title": "The light-switch mystery",
+    "segments": [
+      "01",
+      "02"
+    ],
+    "duration_seconds": 103.7,
+    "sources": [
+      {
+        "key": "01",
+        "title": "The light-switch paradox",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "02",
+        "title": "Three clues",
+        "offset_seconds": 50.3,
+        "first_beat": 6
+      }
+    ]
+  },
+  "02": {
+    "title": "Amber, charge and current",
+    "segments": [
+      "03",
+      "04"
+    ],
+    "duration_seconds": 87.6,
+    "sources": [
+      {
+        "key": "03",
+        "title": "Amber and an invisible fluid",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "04",
+        "title": "Current flows backwards",
+        "offset_seconds": 52.3,
+        "first_beat": 7
+      }
+    ]
+  },
+  "03": {
+    "title": "From sparks to electromagnetic waves",
+    "segments": [
+      "05"
+    ],
+    "duration_seconds": 69.8,
+    "sources": [
+      {
+        "key": "05",
+        "title": "From sparks to a steady current",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "04": {
+    "title": "Finding the electron",
+    "segments": [
+      "06"
+    ],
+    "duration_seconds": 62.5,
+    "sources": [
+      {
+        "key": "06",
+        "title": "Thomson finds the electron",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "05": {
+    "title": "Current and the slow electron",
+    "segments": [
+      "07",
+      "08"
+    ],
+    "duration_seconds": 138.3,
+    "sources": [
+      {
+        "key": "07",
+        "title": "What a current really is",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "08",
+        "title": "Deriving the drift speed",
+        "offset_seconds": 45.7,
+        "first_beat": 7
+      }
+    ]
+  },
+  "06": {
+    "title": "Three speeds and alternating current",
+    "segments": [
+      "09",
+      "10"
+    ],
+    "duration_seconds": 125.7,
+    "sources": [
+      {
+        "key": "09",
+        "title": "Three very different speeds",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "10",
+        "title": "Alternating current goes nowhere",
+        "offset_seconds": 71.1,
+        "first_beat": 10
+      }
+    ]
+  },
+  "07": {
+    "title": "Inside a copper crystal",
+    "segments": [
+      "11",
+      "12"
+    ],
+    "duration_seconds": 122.6,
+    "sources": [
+      {
+        "key": "11",
+        "title": "Into the copper",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "12",
+        "title": "The copper crystal",
+        "offset_seconds": 53.9,
+        "first_beat": 7
+      }
+    ]
+  },
+  "08": {
+    "title": "Drude and the quantum clue",
+    "segments": [
+      "13"
+    ],
+    "duration_seconds": 72.4,
+    "sources": [
+      {
+        "key": "13",
+        "title": "Drude's pinball machine",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "09": {
+    "title": "From electron waves to energy bands",
+    "segments": [
+      "14",
+      "15"
+    ],
+    "duration_seconds": 108.4,
+    "sources": [
+      {
+        "key": "14",
+        "title": "Electrons are waves",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "15",
+        "title": "From two atoms to a band",
+        "offset_seconds": 48.7,
+        "first_beat": 7
+      }
+    ]
+  },
+  "10": {
+    "title": "Why band gaps appear",
+    "segments": [
+      "16"
+    ],
+    "duration_seconds": 86.6,
+    "sources": [
+      {
+        "key": "16",
+        "title": "Why band gaps appear",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "11": {
+    "title": "Pauli and the Fermi sea",
+    "segments": [
+      "17",
+      "18"
+    ],
+    "duration_seconds": 139.1,
+    "sources": [
+      {
+        "key": "17",
+        "title": "The exclusion principle",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "18",
+        "title": "The Fermi sea",
+        "offset_seconds": 61.9,
+        "first_beat": 8
+      }
+    ]
+  },
+  "12": {
+    "title": "Occupied states and electric current",
+    "segments": [
+      "19",
+      "20"
+    ],
+    "duration_seconds": 137.7,
+    "sources": [
+      {
+        "key": "19",
+        "title": "Why fast electrons carry no current",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "20",
+        "title": "Fermi-Dirac and the filled band",
+        "offset_seconds": 52.4,
+        "first_beat": 8
+      }
+    ]
+  },
+  "13": {
+    "title": "Metal, diamond and graphite",
+    "segments": [
+      "21"
+    ],
+    "duration_seconds": 77.4,
+    "sources": [
+      {
+        "key": "21",
+        "title": "Metal, diamond, graphite",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "14": {
+    "title": "Engineering semiconductor carriers",
+    "segments": [
+      "22",
+      "23"
+    ],
+    "duration_seconds": 120.2,
+    "sources": [
+      {
+        "key": "22",
+        "title": "Semiconductors",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "23",
+        "title": "Doping",
+        "offset_seconds": 66.9,
+        "first_beat": 8
+      }
+    ]
+  },
+  "15": {
+    "title": "The transistor",
+    "segments": [
+      "24"
+    ],
+    "duration_seconds": 64.1,
+    "sources": [
+      {
+        "key": "24",
+        "title": "The transistor",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "16": {
+    "title": "Resistance and Bloch waves",
+    "segments": [
+      "25",
+      "26"
+    ],
+    "duration_seconds": 124.6,
+    "sources": [
+      {
+        "key": "25",
+        "title": "What resistance really is",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "26",
+        "title": "Bloch waves",
+        "offset_seconds": 71.5,
+        "first_beat": 9
+      }
+    ]
+  },
+  "17": {
+    "title": "Scattering and Joule heating",
+    "segments": [
+      "27"
+    ],
+    "duration_seconds": 73.5,
+    "sources": [
+      {
+        "key": "27",
+        "title": "Where resistance comes from",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "18": {
+    "title": "Superconductivity and Cooper pairs",
+    "segments": [
+      "28",
+      "29"
+    ],
+    "duration_seconds": 142.2,
+    "sources": [
+      {
+        "key": "28",
+        "title": "Resistance vanishes",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "29",
+        "title": "Cooper pairs",
+        "offset_seconds": 51.0,
+        "first_beat": 7
+      }
+    ]
+  },
+  "19": {
+    "title": "Fields and the closing switch",
+    "segments": [
+      "30",
+      "31"
+    ],
+    "duration_seconds": 107.1,
+    "sources": [
+      {
+        "key": "30",
+        "title": "Fields",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "31",
+        "title": "When the switch closes",
+        "offset_seconds": 58.4,
+        "first_beat": 8
+      }
+    ]
+  },
+  "20": {
+    "title": "Following the energy",
+    "segments": [
+      "32"
+    ],
+    "duration_seconds": 76.6,
+    "sources": [
+      {
+        "key": "32",
+        "title": "Poynting's discovery",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "21": {
+    "title": "Energy enters matter: the paradox solved",
+    "segments": [
+      "33",
+      "34"
+    ],
+    "duration_seconds": 123.0,
+    "sources": [
+      {
+        "key": "33",
+        "title": "How energy enters a resistor",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "34",
+        "title": "The paradox, solved",
+        "offset_seconds": 50.6,
+        "first_beat": 6
+      }
+    ]
+  },
+  "22": {
+    "title": "Quantum fields and QED",
+    "segments": [
+      "35",
+      "36"
+    ],
+    "duration_seconds": 121.7,
+    "sources": [
+      {
+        "key": "35",
+        "title": "Particles are ripples in fields",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "36",
+        "title": "Quantum electrodynamics",
+        "offset_seconds": 55.2,
+        "first_beat": 7
+      }
+    ]
+  },
+  "23": {
+    "title": "The layers inside electricity",
+    "segments": [
+      "37"
+    ],
+    "duration_seconds": 64.7,
+    "sources": [
+      {
+        "key": "37",
+        "title": "Layers of electricity",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      }
+    ]
+  },
+  "24": {
+    "title": "The answer behind a light switch",
+    "segments": [
+      "38",
+      "39"
+    ],
+    "duration_seconds": 62.0,
+    "sources": [
+      {
+        "key": "38",
+        "title": "The answer in a light switch",
+        "offset_seconds": 0.0,
+        "first_beat": 1
+      },
+      {
+        "key": "39",
+        "title": "Stay curious",
+        "offset_seconds": 54.6,
+        "first_beat": 7
+      }
+    ]
+  }
+}

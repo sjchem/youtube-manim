@@ -1,0 +1,1 @@
+Multiply by n, the number of carriers per cubic meter, and by the charge each one carries, e. The current is I equals n e A v d.

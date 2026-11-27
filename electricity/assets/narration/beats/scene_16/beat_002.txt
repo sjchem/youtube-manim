@@ -1,0 +1,1 @@
+A longer wire resists more. A thicker wire resists less. Rho, the resistivity, belongs to the material.

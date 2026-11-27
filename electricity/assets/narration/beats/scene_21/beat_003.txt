@@ -1,0 +1,1 @@
+Poynting's theorem keeps the books. The rate of change of field energy, plus the energy flowing out, equals minus J dot E: the energy handed over to matter.

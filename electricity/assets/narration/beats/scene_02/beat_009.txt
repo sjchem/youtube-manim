@@ -1,0 +1,1 @@
+Conventional current points one way. Electron drift points the other. For most circuit calculations it makes no difference: negative charge moving left carries the same current as positive charge moving right.

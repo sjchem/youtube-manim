@@ -1,0 +1,1 @@
+Fill the lowest states first, two electrons per point, and the occupied states form a ball: the Fermi sphere. Its surface is the Fermi surface.

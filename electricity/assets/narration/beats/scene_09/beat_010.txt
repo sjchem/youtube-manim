@@ -1,0 +1,1 @@
+For N atoms, one orbital each gives N spatial states, packed into a fixed energy range.

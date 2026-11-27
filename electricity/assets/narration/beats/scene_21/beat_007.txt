@@ -1,0 +1,1 @@
+Charge transport: described by electric current, carried by charges, measured in amperes. Here, the electron drift can be incredibly slow.

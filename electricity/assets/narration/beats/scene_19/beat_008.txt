@@ -1,0 +1,1 @@
+So what really happens when a switch closes?

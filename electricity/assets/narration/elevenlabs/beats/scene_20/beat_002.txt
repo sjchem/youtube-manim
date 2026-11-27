@@ -1,0 +1,1 @@
+[warm, curious documentary delivery] The flow is described by a vector, now called the Poynting vector. In vacuum, S equals one over mu zero, times E cross B.
