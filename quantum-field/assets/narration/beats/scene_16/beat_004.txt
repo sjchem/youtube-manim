@@ -1,0 +1,1 @@
+For this scalar field, causality demands that the commutator of phi at x and phi at y is zero whenever they are spacelike separated. This is microcausality. A local operation here cannot be used to send a message there. But the vacuum correlation itself need not vanish.

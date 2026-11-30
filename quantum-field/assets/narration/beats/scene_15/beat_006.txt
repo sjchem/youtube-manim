@@ -1,0 +1,1 @@
+Each field value averages zero. Their product doesn't. Here it is, computed for a simple field on a chain. Nearby regions are strongly correlated, and the correlation fades with distance, but not abruptly.

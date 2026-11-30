@@ -1,0 +1,1 @@
+Quantum field theory has a tool for this: operators that change how many quanta a mode holds.

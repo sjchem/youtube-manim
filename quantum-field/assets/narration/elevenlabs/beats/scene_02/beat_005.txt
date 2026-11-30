@@ -1,0 +1,1 @@
+[warm, curious documentary delivery] [pause] Now measure the wind across a landscape. At every point it has a speed and a direction. That is a vector field: v of x, y, z and t.

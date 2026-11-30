@@ -1,0 +1,1 @@
+Take two quantum systems, A and B. Classically, you could describe each one on its own.

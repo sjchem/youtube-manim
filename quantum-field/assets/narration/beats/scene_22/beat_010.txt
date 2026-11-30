@@ -1,0 +1,1 @@
+Then repeat the calculation with finer and finer spacing, to approach the continuum.

@@ -1,0 +1,1 @@
+Quantum mechanics changes this. The allowed energies become a ladder. E n equals h bar omega, times n plus one half, where n is zero, one, two, three, and so on.

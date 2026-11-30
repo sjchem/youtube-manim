@@ -1,0 +1,1 @@
+We can define that field with a small test charge: E equals F over q. Force per unit charge, at every point. Every interaction becomes local.

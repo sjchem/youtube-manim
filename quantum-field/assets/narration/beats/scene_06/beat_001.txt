@@ -1,0 +1,1 @@
+Pull a mass on a spring, and let go. It swings back and forth, again and again.

@@ -1,0 +1,1 @@
+Pick two points, x and y, and look at the correlation function: G of x y equals the vacuum expectation of phi at x times phi at y.

@@ -1,0 +1,1 @@
+[warm, curious documentary delivery] The inertial and accelerating observers use different coordinates, so they split the same field differently. Their operators are related by a Bogoliubov transformation: b equals alpha a, plus beta a dagger.

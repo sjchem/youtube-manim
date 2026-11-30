@@ -1,0 +1,1 @@
+The key insight: the parameters written in the equations are not the quantities we measure. A bare mass, m zero, equals a renormalized mass, m R, plus a counterterm, delta m. The infinities are absorbed into a consistent redefinition.

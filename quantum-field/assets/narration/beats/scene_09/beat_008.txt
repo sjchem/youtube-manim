@@ -1,0 +1,1 @@
+So if particles are field excitations, why do detectors register single, localized clicks?

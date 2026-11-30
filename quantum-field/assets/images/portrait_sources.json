@@ -1,0 +1,106 @@
+{
+  "faraday.jpg": {
+    "person": "Michael Faraday",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Michael_Faraday_sitting_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Michael_Faraday_sitting_crop.jpg/960px-Michael_Faraday_sitting_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "date": "c. 1850s"
+  },
+  "maxwell.jpg": {
+    "person": "James Clerk Maxwell",
+    "source_page": "https://commons.wikimedia.org/wiki/File:James-Clerk-Maxwell-1831-1879.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "date": "circa 1870date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902"
+  },
+  "de_broglie.jpg": {
+    "person": "Louis de Broglie",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Broglie_Big.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Broglie_Big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Broglie_Big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "date": "1929"
+  },
+  "schrodinger.jpg": {
+    "person": "Erwin Schrödinger",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg/960px-Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "date": "1933"
+  },
+  "pauli.jpg": {
+    "person": "Wolfgang Pauli",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pauli.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pauli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pauli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Nobel foundation",
+    "date": "1945"
+  },
+  "dirac.jpg": {
+    "person": "Paul Dirac",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Nobel Foundation",
+    "date": "1933"
+  },
+  "schwinger.jpg": {
+    "person": "Julian Schwinger",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Schwinger.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Schwinger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Schwinger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Nobel foundation",
+    "date": "1965"
+  },
+  "tomonaga.jpg": {
+    "person": "Shin'ichirō Tomonaga",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomonaga.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "Public domain",
+    "artist": "Nobel foundation",
+    "date": "1965"
+  },
+  "planck.jpg": {
+    "person": "Max Planck",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Max_Planck_%281858-1947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Max_Planck_%281858-1947%29.jpg/960px-Max_Planck_%281858-1947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author, credited to Transocean Berlin (see imprint in the lower right corner)"
+  },
+  "einstein.jpg": {
+    "person": "Albert Einstein",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Albert_Einstein_Head_cleaned.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "Oren Jack Turner"
+  },
+  "noether.jpg": {
+    "person": "Emmy Noether",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Emmy_Noether_%283x4_cropped%29.jpg/960px-Emmy_Noether_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author\n\nPublisher: Mathematical Association of America [3], Brooklyn Museum [4], Agnes Scott College [5], [6]"
+  },
+  "anderson.jpg": {
+    "person": "Carl David Anderson",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Carl_David_Anderson.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Carl_David_Anderson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Carl_David_Anderson.jpg/960px-Carl_David_Anderson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "No restrictions",
+    "artist": "Smithsonian Institution"
+  }
+}

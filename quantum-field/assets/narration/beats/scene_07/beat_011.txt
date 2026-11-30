@@ -1,0 +1,1 @@
+So what exactly is a quantum field? A classical field gives an ordinary number at every point. A quantum field, phi hat of x, is an operator at every point. More precisely, an operator-valued distribution: you get well-defined quantities by smearing it over a small region.

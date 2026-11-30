@@ -1,0 +1,1 @@
+Now a fixed-particle description reaches its limit. It follows a fixed number of particles. How can it describe a particle that appears? Or one that ceases to exist? We need a framework in which the number of particles can change.

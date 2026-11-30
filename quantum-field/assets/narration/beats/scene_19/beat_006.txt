@@ -1,0 +1,1 @@
+Join vertices, and you can calculate annihilation, pair production, Compton scattering, and electrons repelling each other.

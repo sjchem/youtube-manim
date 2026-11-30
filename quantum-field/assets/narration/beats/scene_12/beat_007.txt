@@ -1,0 +1,1 @@
+The uncertainty principle says some pairs of quantities can't both be sharp. For position and momentum, delta x delta p is at least h bar over two.

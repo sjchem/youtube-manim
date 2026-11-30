@@ -1,0 +1,1 @@
+It grows in proportion to the acceleration, but the numbers are absurdly small. At Earth's surface gravity, nine point eight one meters per second squared, it's about four times ten to the minus twenty kelvin.

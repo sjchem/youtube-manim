@@ -1,0 +1,1 @@
+[warm, curious documentary delivery] Take two events separated by a distance delta r and a time delta t. If delta r is greater than c delta t, not even light can connect them. They are spacelike separated.

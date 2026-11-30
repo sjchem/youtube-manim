@@ -1,0 +1,1 @@
+Quantum mechanics allows states that can't be split into separate pieces. Consider the singlet: one over root two, times up-down minus down-up.

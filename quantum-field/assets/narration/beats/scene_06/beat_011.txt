@@ -1,0 +1,1 @@
+A guitar string can vibrate in its fundamental mode, and in higher harmonics. Any shape it makes is a sum of these modes.

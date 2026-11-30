@@ -1,0 +1,1 @@
+Renormalization has a stunning consequence. The strength of an interaction depends on the energy scale.

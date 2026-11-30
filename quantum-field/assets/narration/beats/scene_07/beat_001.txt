@@ -1,0 +1,1 @@
+Take the electromagnetic field inside an ideal box, a cavity. It supports many standing-wave modes.

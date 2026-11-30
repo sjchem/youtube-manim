@@ -1,0 +1,1 @@
+But each detection is a single dot on the screen.

@@ -1,0 +1,1 @@
+And the field is not the state. The field operators describe what can be measured and excited. The state describes what the system is actually doing.

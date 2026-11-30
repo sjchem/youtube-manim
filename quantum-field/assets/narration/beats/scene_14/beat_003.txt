@@ -1,0 +1,1 @@
+An ultrashort laser pulse passes through a special crystal. The electric field there slightly rotates the pulse's polarization. Repeat the measurement again and again, and you can read the statistics of the field.

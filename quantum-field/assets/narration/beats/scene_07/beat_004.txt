@@ -1,0 +1,1 @@
+For the electromagnetic field, each quantum is a photon. A mode with zero photons sits in its ground state. Add one photon, and its energy rises by h bar omega. Add another, and it rises by the same amount again.

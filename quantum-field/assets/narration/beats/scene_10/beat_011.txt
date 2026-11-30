@@ -1,0 +1,1 @@
+In nineteen eighteen, the mathematician Emmy Noether proved a deep link between symmetry and conservation. If the laws don't change with time, energy is conserved. If they don't depend on position, momentum is conserved. And if they don't depend on direction, angular momentum is conserved.

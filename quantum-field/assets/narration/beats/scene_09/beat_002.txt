@@ -1,0 +1,1 @@
+Fermions have half-integer spin: electrons, quarks, neutrinos. Bosons have integer spin: photons, gluons, the Higgs boson.
