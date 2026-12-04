@@ -2,7 +2,9 @@
 sheets stacked along a purple time arrow merge into a single sheet:
 spacetime. A glowing Sun sinks into the sheet and it dips beneath it; a blue
 Earth rolls around the dip on its orbit, trailing a cyan geodesic. The diagram
-rises as it deepens, keeping the visible gold mass and the grid above the footer.
+rises as it deepens and tilts to reveal its interior. The gold mass sits in the
+lowest part of the well; the blue body follows its surface, with natural depth
+ordering between the two spheres and a wireframe behind the visible markers.
 Two chips
 flag the picture honestly: it is only an analogy, and time is warped too. A
 1919 eclipse diagram follows: the Moon covers the Sun, and starlight grazing

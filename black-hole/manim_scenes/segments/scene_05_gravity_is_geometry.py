@@ -2,7 +2,9 @@
 sheets stacked along a purple time arrow merge into a single sheet:
 spacetime. A glowing Sun sinks into the sheet and it dips beneath it; a blue
 Earth rolls around the dip on its orbit, trailing a cyan geodesic. The diagram
-rises as it deepens, keeping the visible gold mass and the grid above the footer.
+rises as it deepens and tilts to reveal its interior. The gold mass sits in the
+lowest part of the well; the blue body follows its surface, with natural depth
+ordering between the two spheres and a wireframe behind the visible markers.
 Two chips
 flag the picture honestly: it is only an analogy, and time is warped too. A
 1919 eclipse diagram follows: the Moon covers the Sun, and starlight grazing
@@ -52,21 +54,23 @@ def play_scene(scene: Scene) -> None:
         stage.drop(s)
     sheet = sheets[0]
     sheet.keep_in_frame = True
+    sheet.bias = -100.0  # wireframe backdrop for the surface-following markers
     play_in(scene, t, 1, stage.fade(sheet, 1.0), *stage.turn(yaw=-0.15), run_time=0.8)
 
     # --- 1. Matter bends spacetime ----------------------------------------------------------------------------
     beat(scene, t, 1)
-    sun = Ball(lambda: np.array([0.0, sheet_height(0)(np.array([0.0]), np.array([0.0]))[0] + 0.55, 0.0]), 0.55,
+    sun = Ball(lambda: np.array([0.0, sheet_height(0)(np.array([0.0]), np.array([0.0]))[0] + 0.18, 0.0]), 0.55,
                cfg.STAR_SURFACE)
-    # This is a geometry analogy: retain a clear mass marker over the wireframe
-    # rather than letting the mesh's average depth paint through the gold ball.
-    sun.bias = 20.0
+    # Seat the mass marker inside the depression. Both spheres retain their
+    # actual projected depth, so the foreground planet can pass in front.
+    sun.bias = 0.0
     sun_glow = Halo(sun, cfg.GOLD, reach=2.2, layers=40, peak=0.12)
-    sun_glow.bias = 19.0
+    sun_glow.bias = -0.01
     sun.presence = sun_glow.presence = 0.0
     stage.add_body(sun_glow, sun)
     scene.play(FadeOut(woven), FadeOut(year), stage.fade(sun, 1.0), stage.fade(sun_glow, 1.0), run_time=0.8)
-    play_in(scene, t, 2, dip.to(stage, 1.0, rate_func=smooth), stage.glide(UP * 1.55), run_time=3.2)
+    play_in(scene, t, 2, dip.to(stage, 1.0, rate_func=smooth), stage.glide(UP * 2.0),
+            stage.zoom_to(0.60), *stage.turn(pitch=0.82), run_time=3.2)
 
     # --- 2. The Earth follows a geodesic --------------------------------------------------------------------
     beat(scene, t, 2)
@@ -80,7 +84,8 @@ def play_scene(scene: Scene) -> None:
 
     earth = Ball(earth_pos, 0.22, cfg.EARTH_BLUE)
     trail = Curve(lambda: np.array([earth_pos(clock.value - d) for d in np.linspace(0, 4.5, 50)]), cfg.CYAN, width=4)
-    earth.bias, trail.bias = 2.0, 1.0  # keep the geodesic legible on the wireframe
+    earth.bias = 0.0
+    trail.bias = -50.0  # above the mesh, below either sphere
     earth.presence = trail.presence = 0.0
     stage.add_body(earth, trail)
     scene.play(stage.fade(earth, 1.0), stage.fade(trail, 1.0), run_time=0.8)
