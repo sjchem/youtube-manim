@@ -1,0 +1,1 @@
+Nearby falling objects drift apart along the radial direction, and squeeze together sideways. That's a tidal effect. Across a length L, the stretch is about two G M L over r cubed.

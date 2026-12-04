@@ -1,0 +1,1 @@
+Here's how to picture that boundary. At every event, light marks out a cone: every place you could possibly reach next.

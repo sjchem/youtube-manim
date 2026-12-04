@@ -1,0 +1,32 @@
+{
+  "newton.jpg": {
+    "person": "Isaac Newton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "license": "Public domain",
+    "artist": "Godfrey Kneller (1689)"
+  },
+  "einstein.jpg": {
+    "person": "Albert Einstein",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "license": "Public domain",
+    "artist": "Oren Jack Turner"
+  },
+  "laplace.jpg": {
+    "person": "Pierre-Simon Laplace",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pierre-Simon_Laplace.jpg",
+    "license": "Public domain",
+    "artist": "Unknown (posthumous portrait)"
+  },
+  "schwarzschild.jpg": {
+    "person": "Karl Schwarzschild",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Karl_schwarzschild.jpg",
+    "license": "Public domain",
+    "artist": "Unknown"
+  },
+  "hawking.jpg": {
+    "person": "Stephen Hawking",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA StarChild"
+  }
+}

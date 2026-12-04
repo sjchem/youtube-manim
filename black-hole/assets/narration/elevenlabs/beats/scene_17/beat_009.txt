@@ -1,0 +1,1 @@
+[warm, curious documentary delivery] In quantum mechanics, that reversibility is called unitarity. A state evolves as psi of t equals U psi of zero, where U dagger U equals the identity. The evolution preserves the distinctions between possible initial states.

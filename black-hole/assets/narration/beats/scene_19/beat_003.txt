@@ -1,0 +1,1 @@
+To measure curvature without being fooled by coordinates, physicists use quantities like the Kretschmann scalar. For Schwarzschild spacetime, K equals forty-eight G squared M squared, over c to the fourth r to the sixth.

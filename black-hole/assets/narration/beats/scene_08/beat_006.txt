@@ -1,0 +1,1 @@
+It doesn't. That's a flaw in the coordinates, like the way lines of longitude crowd together at the North Pole. Nothing is wrong with the ground there.

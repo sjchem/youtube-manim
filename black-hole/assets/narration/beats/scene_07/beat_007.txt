@@ -1,0 +1,1 @@
+Notice the pattern. The radius grows in direct proportion to the mass. Double the mass, and you double the radius.

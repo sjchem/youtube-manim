@@ -1,0 +1,1 @@
+It adds a new ingredient: angular momentum, J. We measure the spin with a single number, a star, equal to c J over G M squared. For an ordinary Kerr black hole, it lies between zero and one.

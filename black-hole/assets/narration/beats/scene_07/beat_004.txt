@@ -1,0 +1,1 @@
+Remarkably, that's exactly the Schwarzschild radius from Einstein's equations. But don't be fooled. The Newtonian argument gives the right radius, but it does not explain a causal horizon. That requires general relativity.

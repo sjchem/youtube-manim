@@ -1,0 +1,1 @@
+For a clock hovering at radius r, d tau equals d t times the square root of one minus r s over r. Tau is the time on the hovering clock. t is the time on a clock far away.

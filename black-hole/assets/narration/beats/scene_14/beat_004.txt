@@ -1,0 +1,1 @@
+Before Hawking's discovery, Jacob Bekenstein noticed a puzzle. The second law of thermodynamics says the total entropy of an isolated system never decreases.
