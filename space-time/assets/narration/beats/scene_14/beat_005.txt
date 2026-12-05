@@ -1,0 +1,1 @@
+Clocks do not pull objects downward. Clock rates and falling paths are related features of one geometry. Einstein's theory supplies the mathematical link. Our animation illustrates that connection without asking you to calculate it.

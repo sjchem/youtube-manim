@@ -1,0 +1,14 @@
+{
+  "earth_nasa_blue_marble.jpg": {
+    "credit": "NASA Blue Marble; NASA Goddard Space Flight Center, Reto Stöckli and Robert Simmon",
+    "context": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+    "download_mirror": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_atmos_2048.jpg",
+    "use": "Albedo imagery projected onto a sphere; lighting and atmosphere rendered by the scene."
+  },
+  "moon_nasa_lroc.jpg": {
+    "credit": "NASA Scientific Visualization Studio / LRO / LROC; Ernie Wright",
+    "context": "https://science.nasa.gov/svs/cgi-moon-kit/",
+    "download": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg",
+    "use": "Lunar albedo imagery projected onto a sphere; lighting rendered by the scene."
+  }
+}

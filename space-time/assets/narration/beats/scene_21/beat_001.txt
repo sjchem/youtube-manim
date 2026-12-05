@@ -1,0 +1,1 @@
+Open a navigation app. Your position depends on signals from satellites carrying precise clocks. Their transmission times help the receiver determine how far away those satellites were.

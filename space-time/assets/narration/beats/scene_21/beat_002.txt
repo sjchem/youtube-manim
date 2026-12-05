@@ -1,0 +1,1 @@
+Tiny timing errors matter because light travels so quickly. The system accounts for satellite motion, positions, and differences between clock rates in orbit and near Earth's surface.

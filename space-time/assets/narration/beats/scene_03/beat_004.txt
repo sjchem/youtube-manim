@@ -1,0 +1,1 @@
+We still use it for ordinary speeds and weak gravity, where its approximations work remarkably well.

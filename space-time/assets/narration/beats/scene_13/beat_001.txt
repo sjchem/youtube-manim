@@ -1,0 +1,1 @@
+Release two objects side by side above Earth. Both fall freely toward the planet's centre. Over time, their separation changes.

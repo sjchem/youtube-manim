@@ -1,0 +1,1 @@
+A clock sends a flash on every tick. An observer higher up counts those flashes using their own clock. Light makes the comparison possible.

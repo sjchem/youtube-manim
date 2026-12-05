@@ -1,0 +1,26 @@
+{
+  "newton.jpg": {
+    "person": "Isaac Newton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "license": "Public domain",
+    "artist": "Godfrey Kneller (1689)"
+  },
+  "einstein.jpg": {
+    "person": "Albert Einstein",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "license": "Public domain",
+    "artist": "Oren Jack Turner"
+  },
+  "schwarzschild.jpg": {
+    "person": "Karl Schwarzschild",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Karl_schwarzschild.jpg",
+    "license": "Public domain",
+    "artist": "Unknown"
+  },
+  "minkowski.jpg": {
+    "person": "Hermann Minkowski",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Minkowski_Portrait.jpg",
+    "license": "Public domain",
+    "artist": "Unknown (early twentieth century)"
+  }
+}
