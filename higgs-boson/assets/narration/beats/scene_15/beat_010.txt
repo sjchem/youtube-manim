@@ -1,0 +1,1 @@
+More data make random fluctuations less important relative to the growing sample. The bump becomes easier to distinguish. These are simulated events. The real discovery required detailed background models, detector calibration and many cross-checks.

@@ -1,0 +1,32 @@
+{
+  "newton.jpg": {
+    "person": "Isaac Newton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "license": "Public domain",
+    "artist": "Godfrey Kneller (1689)"
+  },
+  "einstein.jpg": {
+    "person": "Albert Einstein",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "license": "Public domain",
+    "artist": "Oren Jack Turner"
+  },
+  "higgs.jpg": {
+    "person": "Peter Higgs",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Peter_W._Higgs_(50372668271)_(cropped).jpg",
+    "license": "CC BY 2.0 (attribution required: credit in the video description)",
+    "artist": "Bengt Nyman (Nobel Laureates 2013, 7 December 2013)"
+  },
+  "englert.jpg": {
+    "person": "François Englert",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Francois_Englert_(3x4_cropped).jpg",
+    "license": "CC BY 2.0 (attribution required: credit in the video description)",
+    "artist": "Bengt Nyman (2013)"
+  },
+  "lederman.jpg": {
+    "person": "Leon Lederman",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Leon_M._Lederman_1988.jpg",
+    "license": "Public domain (U.S. Department of Energy / Fermilab)",
+    "artist": "ENERGY.GOV"
+  }
+}

@@ -1,0 +1,1 @@
+For Higgs decays, the reconstructed values cluster around about one hundred twenty-five G e V. They do not all land on exactly one number. The detector has limited precision, which spreads the signal into a narrow peak.
