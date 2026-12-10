@@ -1,0 +1,1 @@
+So which tool, when? A right triangle: SOH CAH TOA. A side with its opposite angle: the law of sines. Three sides, or two sides and the angle between them: the law of cosines. And the altitude gives one more gift: the area is one half a b sine C.

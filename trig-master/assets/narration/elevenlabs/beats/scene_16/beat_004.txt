@@ -1,0 +1,1 @@
+[warm, conversational delivery] Divide every side by cosine theta. The shape stays the same; only the scale changes. The base becomes one, the vertical side becomes tangent theta, and the hypotenuse becomes secant theta. [short pause] [emphasized] So one plus tangent squared equals secant squared.

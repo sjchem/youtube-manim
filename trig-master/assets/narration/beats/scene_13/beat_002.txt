@@ -1,0 +1,1 @@
+Inverse trigonometry runs it backward. It starts from the ratio and asks: which angle? Arcsine of one half is thirty degrees.

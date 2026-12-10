@@ -1,0 +1,1 @@
+Add the two subtraction-and-addition formulas: sine of A plus B, plus sine of A minus B, equals two sine A cos B.

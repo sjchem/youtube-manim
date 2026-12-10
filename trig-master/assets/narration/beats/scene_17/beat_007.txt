@@ -1,0 +1,1 @@
+Tangent works the same way. Tangent of A minus B is tangent A minus tangent B, over one plus tangent A tangent B. With tangent forty-five equal to one, and tangent thirty equal to one over root three, tangent fifteen comes out as two minus root three.

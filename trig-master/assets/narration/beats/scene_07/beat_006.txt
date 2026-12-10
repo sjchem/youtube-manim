@@ -1,0 +1,1 @@
+Drop an altitude from the top. It cuts the base into two halves of length one, and splits the top angle into two angles of thirty degrees. We now have a thirty, sixty, ninety triangle.

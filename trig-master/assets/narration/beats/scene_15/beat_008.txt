@@ -1,0 +1,1 @@
+But sine can never be two. Its range is minus one to one, so we reject it. Forgetting this check is one of the most common mistakes.

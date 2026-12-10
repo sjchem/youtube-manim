@@ -1,0 +1,1 @@
+Rotate a point through angle theta. Its horizontal coordinate is cos theta, and its vertical coordinate is sine theta, so the point is cos theta plus i sine theta.

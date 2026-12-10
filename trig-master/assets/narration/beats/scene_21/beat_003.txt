@@ -1,0 +1,1 @@
+Real musical sounds are richer than one perfect sine. Imagine a fundamental wave, a smaller wave at twice its frequency, and another at three times its frequency.

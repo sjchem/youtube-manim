@@ -1,0 +1,1 @@
+[warm, conversational delivery] Add the arrows head to tail. They are always perpendicular, so the total arrow has length root of three squared plus four squared: five. Our three, four, five triangle is back.

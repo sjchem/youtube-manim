@@ -1,0 +1,1 @@
+Every point on this circle satisfies x squared plus y squared equals one. Substitute, and Pythagoras becomes cosine squared theta plus sine squared theta equals one.

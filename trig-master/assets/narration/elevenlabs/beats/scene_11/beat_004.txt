@@ -1,0 +1,1 @@
+[warm, conversational delivery] Plot it. Tangent climbs from minus infinity to plus infinity between minus pi over two and pi over two, with vertical asymptotes wherever cosine is zero.

@@ -1,0 +1,1 @@
+The idea becomes vivid with a square wave. Start with one sine. Add the third harmonic at one third the amplitude, then the fifth at one fifth, then the seventh. The top flattens and the jumps steepen. Near each jump, small ripples remain: the Gibbs phenomenon. Infinitely sharp corners demand infinitely many frequencies.

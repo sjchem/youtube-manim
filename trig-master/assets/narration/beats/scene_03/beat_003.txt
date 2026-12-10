@@ -1,0 +1,1 @@
+First example. Convert forty degrees twenty minutes into radians. Sixty minutes make a degree, so twenty minutes is one third of a degree. The angle is forty and one third degrees: one hundred and twenty-one thirds.

@@ -1,0 +1,1 @@
+And here is a trap. The period of tangent is not two pi. A ray at theta plus pi lies on the same line, so tangent repeats every pi.

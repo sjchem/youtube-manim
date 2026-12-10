@@ -1,0 +1,1 @@
+[warm, conversational delivery] [short pause] [curious] How many radius lengths fit around the whole circle? The circumference is two pi r, so exactly two pi of them. A full turn is two pi radians: three hundred and sixty degrees equals two pi radians.

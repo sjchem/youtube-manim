@@ -1,0 +1,1 @@
+Drop an altitude from C to the opposite side. One triangle becomes two right triangles sharing the same height. The base splits into b cos A and a cos B.

@@ -1,0 +1,1 @@
+[warm, conversational delivery] Look at the pattern. Even multiples of pi add pi over six. Odd multiples of pi subtract it. One formula captures them all: x equals n pi plus minus one to the power n, times pi over six, for every integer n.

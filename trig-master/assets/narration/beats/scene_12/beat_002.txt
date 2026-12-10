@@ -1,0 +1,1 @@
+A is the amplitude, the distance from the middle line to a peak. On the circle, A is the radius: a bigger wheel draws a taller wave, a smaller wheel a flatter one. The values now run from minus A to A.

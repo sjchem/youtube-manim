@@ -1,0 +1,1 @@
+Split it into a green piece along the first ray and a purple piece sideways to it. Reading the vertical pieces gives sine of alpha plus beta equals sine alpha cos beta plus cos alpha sine beta. Reading the horizontal pieces gives cos alpha cos beta minus sine alpha sine beta. The minus appears because the purple horizontal piece points left.

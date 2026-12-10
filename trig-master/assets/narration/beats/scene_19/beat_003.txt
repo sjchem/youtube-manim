@@ -1,0 +1,1 @@
+In the left triangle, the height is b sine A. In the right triangle, the same height is a sine B. One height, two descriptions: b sine A equals a sine B.

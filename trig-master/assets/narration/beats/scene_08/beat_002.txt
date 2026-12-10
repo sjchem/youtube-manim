@@ -1,0 +1,1 @@
+With a hypotenuse of one, dividing by it changes nothing. So the opposite side is sine theta itself, and the adjacent side is cosine theta itself.

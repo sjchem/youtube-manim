@@ -1,0 +1,1 @@
+Divide the original triangle by sine theta instead, and its sides become cotangent theta, one, and cosecant theta. Cotangent squared plus one equals cosecant squared. One triangle, the whole Pythagorean family.

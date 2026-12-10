@@ -1,0 +1,1 @@
+Place these angles around the first quarter of a circle. Each ray ends at an exact point, built from those two triangles. With symmetry, this small set will fill the entire circle.

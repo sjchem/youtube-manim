@@ -1,0 +1,1 @@
+A calculator always returns this one principal angle. To find every solution, return to the circle, use symmetry, and add full turns. Let's take both ideas properly, one at a time.

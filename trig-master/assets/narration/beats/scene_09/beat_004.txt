@@ -1,0 +1,1 @@
+Reflect it in the y axis. It lands at one hundred and fifty degrees: the same height, but the horizontal coordinate flips. So sine of one eighty minus theta equals sine theta, while cosine changes sign.

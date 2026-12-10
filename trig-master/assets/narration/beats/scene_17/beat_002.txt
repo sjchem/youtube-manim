@@ -1,0 +1,1 @@
+On the left, sine ninety degrees is one. On the right, one half plus root three over two, about one point three six six. They're not equal. Sine does not split over a sum.

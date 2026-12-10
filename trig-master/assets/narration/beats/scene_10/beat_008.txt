@@ -1,0 +1,1 @@
+Keep turning past one revolution, and the pattern repeats, forever, in both directions. Sine and cosine are periodic, with period two pi. And that answers our first question: a sine wave is the height of a turning point, recorded against angle, or against time when the circle turns steadily.

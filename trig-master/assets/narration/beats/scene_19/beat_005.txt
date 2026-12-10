@@ -1,0 +1,1 @@
+For the law of cosines, use Pythagoras twice. In the right-hand triangle, a squared equals h squared, plus c minus b cos A, squared. In the left-hand triangle, h squared equals b squared minus b squared cos squared A. Substitute and expand: the cos squared terms cancel.

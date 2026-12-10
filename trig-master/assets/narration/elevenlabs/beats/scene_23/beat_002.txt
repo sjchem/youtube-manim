@@ -1,0 +1,1 @@
+[warm, conversational delivery] Start with a slow sine wave. Add a smaller wave that completes two cycles in the same time, another at three times the first frequency, and another at five times. Each component has its own amplitude, frequency, and phase. [short pause] [curious] Fourier analysis asks exactly this: how much of each frequency is present?

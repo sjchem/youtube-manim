@@ -1,0 +1,1 @@
+So the ratios deserve names. Sine theta is opposite over hypotenuse. Cosine theta is adjacent over hypotenuse. Tangent theta is opposite over adjacent.

@@ -1,0 +1,1 @@
+Every component can be drawn as a rotating arrow. Fourier analysis has brought us back to circles, many circles turning together. One final formula writes each rotating arrow in a single, astonishing line.

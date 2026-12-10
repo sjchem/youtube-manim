@@ -1,0 +1,1 @@
+Move two: combine two turns. Rotate through alpha, then through beta. The gold radius ends at alpha plus beta.

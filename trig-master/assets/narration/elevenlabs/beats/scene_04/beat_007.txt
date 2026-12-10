@@ -1,0 +1,1 @@
+[warm, conversational delivery] [pause] [warmly] That's the Pythagorean theorem: a squared plus b squared equals c squared, where c is the side opposite the right angle. Soon this same theorem becomes the most important identity in trigonometry. And notice: enlarge the triangle, and its lengths change, but its shape does not. That unchanging shape is where trigonometry begins.

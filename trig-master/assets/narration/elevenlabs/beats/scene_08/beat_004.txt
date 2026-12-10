@@ -1,0 +1,1 @@
+[warm, conversational delivery] The tip's horizontal coordinate is cosine theta, and its vertical coordinate is sine theta. Every point on the unit circle is cosine theta, sine theta. This definition works for every angle, not just acute ones.

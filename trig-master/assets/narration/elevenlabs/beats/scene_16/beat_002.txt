@@ -1,0 +1,1 @@
+[warm, conversational delivery] We need only three moves: resize a triangle, combine two turns, and reuse or reverse a turn.

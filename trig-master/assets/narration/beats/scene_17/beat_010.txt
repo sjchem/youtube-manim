@@ -1,0 +1,1 @@
+Test it at thirty degrees: three times one half, minus four times one eighth, is one. And sine ninety is one. The identity passes.

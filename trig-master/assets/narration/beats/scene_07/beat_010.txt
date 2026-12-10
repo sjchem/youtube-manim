@@ -1,0 +1,1 @@
+Add the two ends. At zero degrees, sine is zero and cosine is one. At ninety degrees, sine is one, cosine is zero, and tangent is undefined, because it would divide by zero. Now look down the sine column.

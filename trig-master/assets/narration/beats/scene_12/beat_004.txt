@@ -1,0 +1,1 @@
+C is the phase: where the cycle begins. It's like putting the cabin at a different starting angle, so the whole wave slides sideways. Careful: for sine of B theta plus C, the actual slide is C over B, not C.

@@ -1,0 +1,1 @@
+Here is our triangle. Side b is five, side c is eight, and the angle A between them is sixty degrees. Find everything else.

@@ -1,0 +1,1 @@
+It factors: two sine x plus one, times sine x minus two, equals zero. So sine x is minus one half, or sine x is two.

@@ -1,0 +1,1 @@
+In general, a sine x plus b cos x always runs between minus and plus root of a squared plus b squared. Two waves with the same period always add to one wave: a new amplitude and a new phase.

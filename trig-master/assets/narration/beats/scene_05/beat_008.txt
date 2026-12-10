@@ -1,0 +1,1 @@
+Now keep the hypotenuse fixed, and change only the angle. As theta grows, the opposite side grows and the adjacent side shrinks. Sine rises, cosine falls, and tangent, their ratio, climbs fastest of all.

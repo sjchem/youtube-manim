@@ -1,0 +1,1 @@
+So three sine x plus four cos x equals five sine of x plus alpha. The maximum is five, reached when x is about thirty-six point eight seven degrees. The minimum is minus five.

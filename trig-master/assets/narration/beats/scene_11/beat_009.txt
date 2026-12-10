@@ -1,0 +1,1 @@
+Sine and cosine: every real number goes in, and values from minus one to one come out. Tangent and secant skip the odd multiples of pi over two. Cotangent and cosecant skip the multiples of pi. And notice the pattern: each reciprocal is undefined exactly where its parent is zero.

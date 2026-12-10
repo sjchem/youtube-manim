@@ -1,0 +1,1 @@
+In short: sine is O over H, cosine is A over H, and tangent is O over A. And each of these three fractions has a mirror image.

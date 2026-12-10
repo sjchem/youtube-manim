@@ -1,0 +1,1 @@
+Build a square on each side. The square on three has area nine. The square on four has area sixteen. Together, twenty-five: exactly the square on the hypotenuse, whose side is five.

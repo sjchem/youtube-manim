@@ -1,0 +1,1 @@
+Now let the hypotenuse rotate about its fixed end. Its tip traces a circle of radius one: the unit circle.

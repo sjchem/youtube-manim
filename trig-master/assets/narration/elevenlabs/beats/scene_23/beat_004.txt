@@ -1,0 +1,1 @@
+[warm, conversational delivery] Now draw the same signal as a frequency spectrum. The horizontal axis is now frequency, not time, and the height of each bar is the amplitude of that component. Phase also matters for rebuilding a signal, though our bars show amplitude only. The time view tells us when; the frequency view tells us what is inside.

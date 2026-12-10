@@ -1,0 +1,1 @@
+[warm, conversational delivery] [pause] Now a worked example. Find sine inverse of minus one half. Many angles have sine minus one half, like seven pi over six. [short pause] But the answer must lie in the principal range. [short pause] [emphasized] That gives minus pi over six.

@@ -1,0 +1,1 @@
+We get the law of cosines: a squared equals b squared plus c squared minus two b c cos A. Put A equal to ninety degrees: cos A is zero, and it collapses to Pythagoras. The law of cosines is Pythagoras with a correction for the angle.

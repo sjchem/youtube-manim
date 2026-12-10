@@ -1,0 +1,1 @@
+The circle gives every angle a sign pattern. In quadrant one, all three functions are positive. In quadrant two, only sine. In quadrant three, only tangent. In quadrant four, only cosine.

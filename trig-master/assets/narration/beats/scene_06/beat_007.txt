@@ -1,0 +1,1 @@
+That also tells us when a function is undefined. Wherever cosine is zero, tangent and secant divide by zero. Wherever sine is zero, cotangent and cosecant do. Learn sine and cosine deeply, and the other four follow. For exact values, we need just two simple triangles.

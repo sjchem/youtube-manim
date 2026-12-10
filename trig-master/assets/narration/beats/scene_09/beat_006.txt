@@ -1,0 +1,1 @@
+Reflect it in the x axis, and we reach minus thirty degrees. Cosine stays, sine flips. Cosine is an even function; sine is odd.

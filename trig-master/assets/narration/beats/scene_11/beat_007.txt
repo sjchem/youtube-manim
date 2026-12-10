@@ -1,0 +1,1 @@
+Secant does the same with cosine. So secant and cosecant can never lie between minus one and one. An equation like secant x equals one half has no solution at all.

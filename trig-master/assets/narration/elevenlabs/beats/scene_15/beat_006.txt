@@ -1,0 +1,1 @@
+[warm, conversational delivery] Two functions are awkward, so use the identity: cos squared x is one minus sine squared x. The equation becomes two sine squared x, minus three sine x, minus two, equals zero.

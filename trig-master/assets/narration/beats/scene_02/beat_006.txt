@@ -1,0 +1,1 @@
+Degrees count slices. Radians measure the arc in radius lengths. Because radians come from the circle itself, they keep the formulas of trigonometry, and later of calculus, beautifully simple. Let's put them to work.

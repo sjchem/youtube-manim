@@ -1,0 +1,1 @@
+Forward trigonometry takes an angle, and gives a ratio. Sine of thirty degrees is one half.

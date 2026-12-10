@@ -1,0 +1,1 @@
+Every triangle hides right triangles inside it. Now let's solve one completely.

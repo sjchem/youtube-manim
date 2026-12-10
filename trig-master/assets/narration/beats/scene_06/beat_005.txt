@@ -1,0 +1,1 @@
+So the six functions come in reciprocal pairs. And here's a classic trap: secant is one over cosine, while cosecant is one over sine. The co's do not line up.

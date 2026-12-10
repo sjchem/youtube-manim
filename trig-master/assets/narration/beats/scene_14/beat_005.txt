@@ -1,0 +1,1 @@
+Next, cosine inverse of minus one half. Here the range is zero to pi, so a negative answer is not allowed. The angle with cosine minus one half in that range is two pi over three.

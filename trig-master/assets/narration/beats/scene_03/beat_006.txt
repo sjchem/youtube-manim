@@ -1,0 +1,1 @@
+Radians also give the simplest formula for arc length. An angle of theta radians covers theta radius lengths of arc. So l equals r theta.

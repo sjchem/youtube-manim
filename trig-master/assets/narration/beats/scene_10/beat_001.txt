@@ -1,0 +1,1 @@
+Now let the point keep moving, and record its height on a graph. Horizontal position is the angle; vertical position is sine theta. A guide line carries the height straight across.

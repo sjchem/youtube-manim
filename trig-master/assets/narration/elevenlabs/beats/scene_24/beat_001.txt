@@ -1,0 +1,1 @@
+[warm, conversational delivery] Extend the number line into a plane. The horizontal axis holds the real numbers; the vertical axis holds multiples of i, the number whose square is minus one. Draw the unit circle on this complex plane.

@@ -1,0 +1,1 @@
+Sine runs root zero, root one, root two, root three, root four, all over two. Cosine runs the same list backward. A neat memory aid, but the real reason is the square and the equilateral triangle.

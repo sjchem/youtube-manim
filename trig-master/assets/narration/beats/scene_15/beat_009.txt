@@ -1,0 +1,1 @@
+That leaves sine x equals minus one half, which is sine of minus pi over six. So x equals n pi plus minus one to the power n, times minus pi over six.

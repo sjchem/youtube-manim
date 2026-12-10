@@ -1,0 +1,1 @@
+Reflect it through the centre. It lands at two hundred and ten degrees, and both coordinates flip. So sine and cosine of one eighty plus theta are minus sine and minus cosine.

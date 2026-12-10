@@ -1,0 +1,1 @@
+Sine and cosine stay between minus one and one. Tangent does not. To see why, draw the vertical line touching the unit circle at the point one, zero: the tangent line.

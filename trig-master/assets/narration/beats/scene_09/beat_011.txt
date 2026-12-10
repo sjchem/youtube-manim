@@ -1,0 +1,1 @@
+One more. Sine of seven hundred and sixty-five degrees. Remove full turns first: seven hundred and sixty-five is two full turns plus forty-five. So the answer is sine forty-five: root two over two.

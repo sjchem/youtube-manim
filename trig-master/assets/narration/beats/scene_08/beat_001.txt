@@ -1,0 +1,1 @@
+Scale our three, four, five triangle until the hypotenuse is exactly one. The sides become four fifths, three fifths, and one.

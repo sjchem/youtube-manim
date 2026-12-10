@@ -1,0 +1,1 @@
+A function must give one answer. So arcsine uses only the piece of sine from minus ninety to ninety degrees, where the curve never doubles back. On this principal branch, every height from minus one to one has exactly one angle.

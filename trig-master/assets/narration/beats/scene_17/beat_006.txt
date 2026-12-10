@@ -1,0 +1,1 @@
+Sanity check. Fifteen degrees is about zero point two six two radians, and for small angles sine x is close to x in radians. Zero point two five eight eight: very close. The answer is believable.

@@ -1,0 +1,1 @@
+The memory phrase SOH CAH TOA packs the three ratios into three syllables. SOH: sine is opposite over hypotenuse. CAH: cosine is adjacent over hypotenuse. TOA: tangent is opposite over adjacent. Careful, though: choose the other acute angle, and opposite and adjacent swap roles. Only the hypotenuse never changes; it always faces the right angle.

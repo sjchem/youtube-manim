@@ -1,0 +1,1 @@
+[warm, conversational delivery] Now call A plus B x, and A minus B y. Then A is the average of x and y, and B is half their difference. This gives the sum-to-product formula: sine x plus sine y equals two sine of x plus y over two, times cos of x minus y over two.

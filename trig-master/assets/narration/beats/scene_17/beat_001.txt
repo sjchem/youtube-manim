@@ -1,0 +1,1 @@
+Before using the addition formula, let's kill the most common wrong one. Is sine of A plus B equal to sine A plus sine B? Test it with thirty and sixty degrees.

@@ -1,0 +1,1 @@
+Finally, reverse the double-angle step. Replace alpha by alpha over two and rearrange. We get the half-angle formulas. If you later take a square root, the quadrant decides plus or minus.

@@ -1,0 +1,1 @@
+[warm, conversational delivery] All four new functions are built from sine and cosine alone. Tangent is sine over cosine. Cosecant is one over sine. Secant is one over cosine. Cotangent is cosine over sine.

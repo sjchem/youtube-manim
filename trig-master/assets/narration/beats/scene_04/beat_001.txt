@@ -1,0 +1,1 @@
+To turn angles into numbers, we need a map. Two perpendicular number lines, the x axis and the y axis, give every point of the plane an address.

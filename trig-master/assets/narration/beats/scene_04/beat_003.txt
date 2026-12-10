@@ -1,0 +1,1 @@
+Change the signs, and the point moves into a new quadrant. In quadrant two, x is negative and y is positive. In quadrant three, both are negative. In quadrant four, x is positive and y is negative. And back in quadrant one, both are positive.

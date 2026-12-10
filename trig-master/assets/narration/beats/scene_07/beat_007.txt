@@ -1,0 +1,1 @@
+Pythagoras gives the height: h squared plus one squared equals two squared, so h is root three.

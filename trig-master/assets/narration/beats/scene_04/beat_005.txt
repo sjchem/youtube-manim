@@ -1,0 +1,1 @@
+Now take a right triangle with legs three and four. How long is the third side, the hypotenuse?

@@ -1,0 +1,1 @@
+Now a worked example. Solve two cos squared x plus three sine x equals zero.

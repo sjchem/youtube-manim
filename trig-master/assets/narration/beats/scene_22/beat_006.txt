@@ -1,0 +1,1 @@
+Read it physically. The sum is a fast wave at the average frequency, multiplied by a slow cosine at half the difference. The slow cosine is the outline we saw.

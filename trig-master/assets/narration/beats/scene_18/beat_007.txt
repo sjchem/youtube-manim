@@ -1,0 +1,1 @@
+Now the algebra. Write three sine x plus four cos x as R sine of x plus alpha. Expanding gives R cos alpha equal to three, and R sine alpha equal to four.

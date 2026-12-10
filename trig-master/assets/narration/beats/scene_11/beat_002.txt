@@ -1,0 +1,1 @@
+Extend the radius until it hits that line. By similar triangles, the height of the hit point is sine over cosine: tangent theta. That is where the name tangent comes from.
