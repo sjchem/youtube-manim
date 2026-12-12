@@ -1,0 +1,1 @@
+And i is simply the multiplier with length one and angle ninety degrees. That's why it turns, and why turning twice gives minus one. Complex multiplication is geometry disguised as algebra.

@@ -1,0 +1,1 @@
+Start on the circle at thirty degrees. Every multiplication adds thirty degrees, keeping the length one. Its square is at sixty degrees, its cube at ninety. How many steps make a whole turn?

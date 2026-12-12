@@ -1,0 +1,1 @@
+In the plane, draw each number as an arrow from zero. Move the second arrow so it starts at the tip of the first. The sum is where you end up.

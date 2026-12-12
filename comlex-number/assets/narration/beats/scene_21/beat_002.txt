@@ -1,0 +1,1 @@
+In electrical engineering, an alternating voltage can be represented by a rotating arrow. Its vertical component draws the wave. Another arrow describes current. An angle between them tells us how far their cycles are out of step. 

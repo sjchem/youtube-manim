@@ -1,0 +1,1 @@
+What about other multipliers? Multiply by two, and every arrow doubles in length. Multiply by one half, and it shrinks. Positive real numbers only change size.

@@ -1,0 +1,1 @@
+And two complex numbers are equal only when they land on the same point: equal real parts and equal imaginary parts. One equation between complex numbers is really two equations between real numbers.

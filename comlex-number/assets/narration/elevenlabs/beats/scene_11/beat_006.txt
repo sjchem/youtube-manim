@@ -1,0 +1,1 @@
+[warm, conversational delivery] [pause] And here's a trap. Is three plus four i bigger than four plus three i? [short pause] [emphasized] Neither. Complex numbers have no greater-than order like the real numbers. We can compare their moduli, and here those are equal.

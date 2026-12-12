@@ -1,0 +1,1 @@
+Now stop at theta equals pi. Predict where half a turn will take us from one. Exactly: minus one, on the opposite side. Written in Euler's notation, e to the i pi equals minus one.

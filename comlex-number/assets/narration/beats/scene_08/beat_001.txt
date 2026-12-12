@@ -1,0 +1,1 @@
+Multiply two plus i by one plus i. Before calculating, make a prediction: will the arrow keep its direction, or turn somewhere new?

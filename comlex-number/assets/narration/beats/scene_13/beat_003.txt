@@ -1,0 +1,1 @@
+In coordinates, the point a comma b moves to minus b comma a. The two numbers swap, and one changes sign.

@@ -1,0 +1,1 @@
+Remember the action: undo the turn and undo the stretch. The divisor must be nonzero: multiplying by zero cannot be uniquely reversed.

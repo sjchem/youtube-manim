@@ -1,0 +1,1 @@
+Let's turn the two features of a multiplier into two dials. One dial sets its length, the modulus. The other sets its direction, the argument.

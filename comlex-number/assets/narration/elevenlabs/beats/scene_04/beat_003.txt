@@ -1,0 +1,1 @@
+[warm, conversational delivery] The powers repeat every four steps: one, i, minus one, minus i. So to find any power, divide the exponent by four and keep the remainder.

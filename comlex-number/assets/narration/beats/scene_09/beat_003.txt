@@ -1,0 +1,1 @@
+Add a number to its conjugate, and the imaginary parts cancel: three plus two i, plus three minus two i, is six. Twice the real part.

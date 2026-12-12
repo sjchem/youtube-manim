@@ -1,0 +1,1 @@
+For the calculation, use the conjugate of the denominator, one minus i. Multiplying above and below by the same nonzero number leaves the value unchanged.

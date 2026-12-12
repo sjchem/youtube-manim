@@ -1,0 +1,1 @@
+Now a true complex multiplier: one plus i. Think of its two pieces. Keep the original arrow, then add a copy turned by i. Add the arrows.

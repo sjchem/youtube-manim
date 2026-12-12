@@ -1,0 +1,1 @@
+First split the intended half turn into four steps. These large turns land outside the circle. Watch the endpoint.

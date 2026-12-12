@@ -1,0 +1,1 @@
+Watch these two pieces: two plus i, and two minus i. The imaginary parts are opposites, so they cancel. The ordinary parts add. Out comes four. No cubic expansion needed.

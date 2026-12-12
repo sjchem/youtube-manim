@@ -1,0 +1,1 @@
+By Pythagoras, its length is the square root of three squared plus four squared: root twenty-five, which is five. This length is the modulus, written with bars. The modulus of z equals root of a squared plus b squared.

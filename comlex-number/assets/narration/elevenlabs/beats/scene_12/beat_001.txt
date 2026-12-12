@@ -1,0 +1,1 @@
+[warm, conversational delivery] Distance tells us how far away a point is. Now ask which way it lies. Sweep from the right-hand direction to the arrow. That angle is called the argument. 

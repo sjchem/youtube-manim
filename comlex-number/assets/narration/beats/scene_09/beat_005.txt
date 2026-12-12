@@ -1,0 +1,1 @@
+A complex number times its conjugate is always real and never negative. That's the key that unlocks division.

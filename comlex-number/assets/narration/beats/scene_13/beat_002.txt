@@ -1,0 +1,1 @@
+Take z equals a plus b i, and multiply by i. i times a is a i. i times b i is b i squared, which is minus b. So i z equals minus b plus a i.

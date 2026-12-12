@@ -1,0 +1,1 @@
+Here is the only new rule: i squared becomes minus one. Combine the ordinary pieces, then the imaginary pieces. That gives one plus three i.

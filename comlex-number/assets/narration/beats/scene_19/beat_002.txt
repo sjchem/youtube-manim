@@ -1,0 +1,1 @@
+Here's the idea. Add a tiny perpendicular piece to the arrow by multiplying by one plus a little i. It turns a little and stretches a little. Repeat it.

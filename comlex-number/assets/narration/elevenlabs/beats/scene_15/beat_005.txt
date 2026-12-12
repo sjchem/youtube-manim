@@ -1,0 +1,1 @@
+[warm, conversational delivery] [pause] [emphasized] So here is the answer to our question. Multiplying by a nonzero complex number w rotates by the argument of w, and scales by the modulus of w. Lengths multiply. Angles add.

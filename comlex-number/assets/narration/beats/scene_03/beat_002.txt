@@ -1,0 +1,1 @@
+Minus i works too: its square is also minus one. So the equation has two answers, i and minus i. Our number system has grown.

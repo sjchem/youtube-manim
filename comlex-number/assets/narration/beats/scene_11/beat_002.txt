@@ -1,0 +1,1 @@
+Draw three plus four i. Its real part, three, and its imaginary part, four, are the two legs of a right triangle. The arrow is the hypotenuse.

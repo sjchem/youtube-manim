@@ -1,0 +1,1 @@
+Lift the angle into a third direction, and the trace becomes a helix. Its height draws a sine wave; the other component draws a cosine wave. One rotation, two waves.

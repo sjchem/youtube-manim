@@ -1,0 +1,1 @@
+Division by a nonzero number runs it backward. Undo the stretch, then turn back by the multiplier's angle. We return to our starting arrow. The reverse action explains why lengths divide and angles subtract.

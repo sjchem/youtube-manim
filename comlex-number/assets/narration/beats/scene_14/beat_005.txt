@@ -1,0 +1,1 @@
+Back to our earlier product. Multiplying by one plus i stretches by root two and adds forty-five degrees. The answer is exactly one plus three i, matching our calculation.

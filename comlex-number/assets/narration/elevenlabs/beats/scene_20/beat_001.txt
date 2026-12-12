@@ -1,0 +1,1 @@
+[warm, conversational delivery] Follow one point around a circle of radius one. Its heading changes; its length stays fixed. We measure the angle in radians: a half turn is pi radians, and a full turn is two pi.

@@ -1,0 +1,1 @@
+Now a preview. Place the four values as points: one on the right, i straight up, minus one on the left, minus i straight down. Each multiplication by i is a quarter turn, counterclockwise. Four turns, and we're home. We'll explain why this works in just a few minutes.

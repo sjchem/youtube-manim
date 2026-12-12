@@ -1,0 +1,1 @@
+Real numbers live on the horizontal axis, where b is zero. Purely imaginary numbers live on the vertical axis, where a is zero. Everything else fills the plane.

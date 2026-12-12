@@ -1,0 +1,1 @@
+And in computer graphics, multiply every point of a picture by the same turning number. The whole picture rotates together, keeping its shape. Numbers can describe motion.

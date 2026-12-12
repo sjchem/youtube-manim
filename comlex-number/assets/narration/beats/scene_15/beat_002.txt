@@ -1,0 +1,1 @@
+Turn only the angle dial, and the shape rotates by exactly that angle, keeping its size.

@@ -1,0 +1,1 @@
+Adding the same number to every point slides the whole plane. Addition is a translation: nothing turns, nothing stretches. Multiplication will be very different.
