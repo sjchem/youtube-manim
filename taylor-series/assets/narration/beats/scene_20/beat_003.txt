@@ -1,0 +1,1 @@
+On a more complicated landscape the bowl is only a local guess. We repeat the fit, taking care with each step. Here it takes a few jumps; other landscapes can be harder.

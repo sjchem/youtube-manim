@@ -1,0 +1,1 @@
+Three moments can be ordered in three times two times one, six ways. Each ordering fills a pointed solid inside the cube, a tetrahedron.

@@ -1,0 +1,1 @@
+Let's predict the ship's path, one layer at a time. Before it moves, guess: how many layers do we need to stay on the orbit?

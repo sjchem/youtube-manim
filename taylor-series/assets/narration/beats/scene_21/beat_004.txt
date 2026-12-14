@@ -1,0 +1,1 @@
+For sine, cosine and e to the x, these series can reach any fixed input. Complicated curves become arithmetic.

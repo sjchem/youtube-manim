@@ -1,0 +1,1 @@
+For e to the x, every derivative at zero is one. Watch each new term hug the curve a little further from zero.

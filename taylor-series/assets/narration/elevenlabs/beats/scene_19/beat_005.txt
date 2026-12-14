@@ -1,0 +1,1 @@
+[warm, conversational delivery] The step size is called the learning rate. Too large, and you overshoot; too small, and learning crawls.

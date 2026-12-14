@@ -1,0 +1,1 @@
+For this steady circular orbit, acceleration points toward the planet. Jerk, the change in acceleration, points backwards along the path. These predictions assume the same motion continues; an unexpected force would change the future.

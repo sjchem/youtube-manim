@@ -1,0 +1,1 @@
+Two moments can be ordered in two ways, and by symmetry each order gets an equal share. That two is two factorial.

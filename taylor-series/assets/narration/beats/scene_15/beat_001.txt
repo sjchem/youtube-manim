@@ -1,0 +1,1 @@
+Your turn. Expand the same function around x equals one instead of zero. How far will the series reach now?

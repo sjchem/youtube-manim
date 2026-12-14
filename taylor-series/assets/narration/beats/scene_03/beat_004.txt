@@ -1,0 +1,1 @@
+Add acceleration, with its one half: the path curves toward the planet and hugs the orbit for longer.

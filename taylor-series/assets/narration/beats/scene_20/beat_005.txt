@@ -1,0 +1,1 @@
+A different machine, the same idea as our spaceship: learn from the present, build a simple local model, take the next step.

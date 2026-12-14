@@ -1,0 +1,1 @@
+Zoom in near zero. Flatter, and flatter, and flatter. At x equals one tenth, its value has forty-three zeros after the decimal point.

@@ -1,0 +1,1 @@
+For any fixed input, enough terms bring the sum as close to sine as we like. The sine series works for every real number in radians, and so do the series for cosine and for e to the x.

@@ -1,0 +1,1 @@
+Let's build the series for sine. Differentiate sine and you get cosine; then minus sine, then minus cosine, then sine again. The derivatives go round in a cycle of four.

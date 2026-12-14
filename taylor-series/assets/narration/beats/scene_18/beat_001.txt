@@ -1,0 +1,1 @@
+A real bond is lopsided. Squeezing atoms together costs a lot of energy; pulling them apart is easier. The next Taylor term, the cubic, captures this tilt.

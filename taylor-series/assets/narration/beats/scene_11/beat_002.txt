@@ -1,0 +1,1 @@
+At zero, that cycle reads zero, one, zero, minus one. So only odd powers survive, with alternating signs: x minus x cubed over six, plus x to the fifth over one hundred and twenty, and so on.

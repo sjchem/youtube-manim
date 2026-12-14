@@ -1,0 +1,1 @@
+Real calculators may use tuned polynomials or other algorithms. This is a demonstration of the idea: turn a hard function into simpler arithmetic.

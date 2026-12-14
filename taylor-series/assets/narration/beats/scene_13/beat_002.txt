@@ -1,0 +1,1 @@
+Its series is simple: one minus x squared plus x to the fourth minus x to the sixth, and so on.

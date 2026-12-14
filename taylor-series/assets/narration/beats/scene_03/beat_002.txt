@@ -1,0 +1,1 @@
+Position only: the ship just stays put. That prediction fails at once.

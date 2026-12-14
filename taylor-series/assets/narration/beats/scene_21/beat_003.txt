@@ -1,0 +1,1 @@
+And the factorial is geometry: n moments can be ordered in n factorial ways.

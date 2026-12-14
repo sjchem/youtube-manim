@@ -1,0 +1,1 @@
+Now x cubed. Watch the power fall down every time we differentiate: three, then two, then one. Three times two times one is six. So the next knob is one sixth.

@@ -1,0 +1,1 @@
+Watch the partial sums. Between minus one and one, they settle onto the curve.

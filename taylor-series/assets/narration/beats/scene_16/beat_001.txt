@@ -1,0 +1,1 @@
+One last warning. Smooth is not enough. Meet e to the minus one over x squared, with the value zero at x equals zero.

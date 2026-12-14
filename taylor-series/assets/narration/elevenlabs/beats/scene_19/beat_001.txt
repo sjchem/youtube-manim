@@ -1,0 +1,1 @@
+[warm, conversational delivery] [warmly] Second payoff: how does an AI learn? Training means lowering a number called the loss, which measures how wrong the model is.

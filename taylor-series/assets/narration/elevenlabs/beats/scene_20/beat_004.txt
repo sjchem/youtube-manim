@@ -1,0 +1,1 @@
+[warm, conversational delivery] [pause] [curious] So why doesn't every AI do this? With a billion parameters, the bend becomes a table with a billion times a billion entries: ten to the eighteen. Far too many. Large networks mostly use clever first-order methods, such as Adam W.

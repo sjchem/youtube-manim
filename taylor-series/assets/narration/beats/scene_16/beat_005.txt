@@ -1,0 +1,1 @@
+Functions that really equal their Taylor series near every point are called analytic. Sine, cosine and e to the x are analytic. This one is smooth, but not analytic.

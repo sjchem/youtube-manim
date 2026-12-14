@@ -1,0 +1,1 @@
+Here each extra layer improves the nearby prediction. But two questions remain. Where do the one half and the one sixth come from? And how far ahead can a prediction possibly reach?

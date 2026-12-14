@@ -1,0 +1,1 @@
+Watch a matching parabola slide along a sine wave. Wherever we anchor it, it copies the height, the slope and the bend at that point.

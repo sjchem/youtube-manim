@@ -1,0 +1,1 @@
+Leave the ship for a moment. Here is a famous curve, y equals e to the x, the curve that grows in proportion to itself. Our job: copy it near zero using only simple powers of x.

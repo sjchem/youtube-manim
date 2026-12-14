@@ -1,0 +1,1 @@
+A numerical experiment: drop four hundred random pairs. Two hundred and two land in our triangle, about half.

@@ -1,0 +1,1 @@
+Add jerk, with a one sixth: the prediction bends back and stays close for longer still.

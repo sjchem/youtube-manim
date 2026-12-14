@@ -1,0 +1,1 @@
+[warm, conversational delivery] First-order Taylor: near here, the landscape looks like its tangent. So take a step downhill, against the slope. [emphasized] That's gradient descent.

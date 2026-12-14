@@ -1,0 +1,1 @@
+Knob two: match the slope. The slope of e to the x at zero is also one, so we tilt the line. One plus x. Now it touches the curve and points the same way. That's the tangent line.

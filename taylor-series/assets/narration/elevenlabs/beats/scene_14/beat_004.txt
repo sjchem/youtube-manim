@@ -1,0 +1,1 @@
+[warm, conversational delivery] Both towers stand exactly one unit from zero. Draw the largest circle around zero that avoids them. Its radius is one.

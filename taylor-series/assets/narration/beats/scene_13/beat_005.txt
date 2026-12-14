@@ -1,0 +1,1 @@
+At x equals one, the sums just flip: one, zero, one, zero, forever.

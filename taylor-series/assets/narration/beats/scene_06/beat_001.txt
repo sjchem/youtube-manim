@@ -1,0 +1,1 @@
+So the recipe is simple. Measure a change, divide by the matching factorial, and add a correction. That is what this compact formula says. Nobody needs to memorize it; the pictures explain why it works.
