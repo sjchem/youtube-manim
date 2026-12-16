@@ -1,0 +1,1 @@
+No. Just as in episode one, the fluid touching a surface does not slip. Right at the surface, the air is still, so heat must cross that first layer by conduction.

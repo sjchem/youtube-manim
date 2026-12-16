@@ -1,0 +1,1 @@
+Now a second layer appears: the thermal boundary layer, where the air has been warmed by the plate. Predict: will it be thicker or thinner than the velocity layer?

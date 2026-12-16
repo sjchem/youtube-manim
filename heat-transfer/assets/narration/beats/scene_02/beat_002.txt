@@ -1,0 +1,1 @@
+eduX shows how engineers use the equations: equipment design, calculations, and simulation in Aspen HYSYS and DWSIM. Here, we explore why those equations work.

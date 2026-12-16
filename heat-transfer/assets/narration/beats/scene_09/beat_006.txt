@@ -1,0 +1,1 @@
+So fluid motion does not replace conduction at the wall. It keeps the conditions that let conduction work harder.

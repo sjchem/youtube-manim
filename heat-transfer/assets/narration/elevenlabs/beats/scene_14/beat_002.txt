@@ -1,0 +1,1 @@
+[warm, conversational delivery] Heat works the same way. A temperature difference drives a heat flow through a thermal resistance: Q dot equals delta T over R.

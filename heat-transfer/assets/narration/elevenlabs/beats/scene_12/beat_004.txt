@@ -1,0 +1,1 @@
+[warm, conversational delivery] That ratio is the Prandtl number: P r equals nu over alpha, or mu c p over k. It compares how fast momentum spreads with how fast heat spreads.

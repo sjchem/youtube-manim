@@ -1,0 +1,1 @@
+[warm, conversational delivery] A: replace the steel with copper, which conducts more than twenty-five times better. B: double the cold-side heat transfer coefficient. C: clean off the deposit. [pause] Which helps most?

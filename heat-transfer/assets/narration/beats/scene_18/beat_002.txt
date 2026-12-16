@@ -1,0 +1,1 @@
+The design equation is Q dot equals U A F delta T l m. U we now understand. A is the heat transfer area: hundreds of tubes give a lot of it.

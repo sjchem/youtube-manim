@@ -1,0 +1,1 @@
+In episode one, we followed momentum. Fast layers of fluid handed momentum to slow ones, and that explained viscosity, velocity profiles and pressure drop.

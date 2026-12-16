@@ -1,0 +1,1 @@
+Look at the temperature along each spoon. It falls from hot to cold, and the steepness of that fall is the temperature gradient, d T by d y.

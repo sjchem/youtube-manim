@@ -1,0 +1,1 @@
+This is Fourier's law: q double prime y equals minus k d T by d y. The minus sign says heat flows downhill, toward lower temperature.

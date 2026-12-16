@@ -1,0 +1,1 @@
+Count the crossings at the middle line. Almost as many molecules cross each way, but those heading toward the cold side carry more energy. So energy flows from hot to cold, with no net flow of molecules.

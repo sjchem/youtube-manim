@@ -1,0 +1,1 @@
+Fourier found that the heat flux, the heat flowing through each square metre every second, is proportional to the temperature gradient. The constant is the thermal conductivity, k.

@@ -1,0 +1,1 @@
+Careful: h is not a property of air, the way conductivity is. It depends on the fluid, on how fast it moves, and on the shape of the surface.

@@ -1,0 +1,1 @@
+h is the convective heat transfer coefficient. For our coffee, still air gives h of about ten watts per square metre per kelvin. With sixty degrees of difference, that is six hundred watts per square metre.

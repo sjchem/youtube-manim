@@ -1,0 +1,1 @@
+So three numbers tell the story. Reynolds compares inertia with momentum diffusion. Prandtl compares momentum diffusion with heat diffusion. Nusselt compares convection with conduction.

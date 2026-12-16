@@ -1,0 +1,1 @@
+Conductivities span a huge range: from copper, at about four hundred, down to still air, about fifteen thousand times lower. Still air is an excellent insulator. Remember that.

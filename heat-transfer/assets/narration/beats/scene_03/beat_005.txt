@@ -1,0 +1,1 @@
+So we need three different words. Temperature describes the thermal state: roughly, how vigorously the molecules jiggle. Internal energy is the energy stored inside the matter. And heat is energy on the move, crossing a boundary because of a temperature difference.

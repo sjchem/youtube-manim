@@ -1,0 +1,1 @@
+That ratio is the Nusselt number: N u equals h L over k. For water in a tube two point four centimetres wide, with h of one thousand, the Nusselt number is forty.

@@ -1,0 +1,1 @@
+Divide the conductivity by the heat needed to warm a cubic metre by one degree, rho c p, and you get the thermal diffusivity, alpha. It tells us how quickly a temperature change spreads.

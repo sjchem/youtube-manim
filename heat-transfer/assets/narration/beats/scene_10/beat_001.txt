@@ -1,0 +1,1 @@
+Engineers wrap all of this into one coefficient. The heat flux equals h times the temperature difference between the surface and the fluid far away. This is Newton's law of cooling.
