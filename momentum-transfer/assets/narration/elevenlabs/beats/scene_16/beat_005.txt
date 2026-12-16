@@ -1,0 +1,1 @@
+[warm, conversational delivery] At a fixed flow rate, the hydraulic power, Q times delta P, grows by the same factor. In our laminar line, about sixty-three watts becomes about one kilowatt, before pump efficiency and the rest of the system are counted.

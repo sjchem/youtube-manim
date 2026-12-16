@@ -1,0 +1,1 @@
+In a pipe, flow below about two thousand three hundred is usually laminar, and above about four thousand generally turbulent, with a transition between. These limits are approximate; disturbances matter.

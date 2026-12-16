@@ -1,0 +1,1 @@
+The wall stress sets the pressure drop, and halving the diameter multiplies it sixteen times. What looked like separate equations is one physical story.

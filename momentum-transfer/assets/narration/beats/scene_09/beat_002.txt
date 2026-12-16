@@ -1,0 +1,1 @@
+The molecules are not frozen. They still jiggle furiously. But their average motion along the wall is zero.

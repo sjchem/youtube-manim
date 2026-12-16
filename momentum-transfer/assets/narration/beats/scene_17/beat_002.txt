@@ -1,0 +1,1 @@
+Heat moves from hot to cold. That is Fourier's law. A dissolved substance, like salt in water, spreads from high to low concentration. That is Fick's law. In each case, a steeper change gives a stronger transfer.

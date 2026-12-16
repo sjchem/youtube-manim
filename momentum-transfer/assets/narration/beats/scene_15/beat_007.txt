@@ -1,0 +1,1 @@
+Four times the speed, half the diameter: the Reynolds number doubles, from five hundred to one thousand. Still laminar, so sixteen is exact. The pressure drop climbs from sixteen to two hundred and fifty-six kilopascals.

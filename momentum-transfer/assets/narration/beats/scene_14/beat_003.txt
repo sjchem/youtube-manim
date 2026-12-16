@@ -1,0 +1,1 @@
+In steady flow the two forces balance. A longer pipe has more wall to drag on. At the same wall stress, a narrower pipe needs a larger pressure drop.

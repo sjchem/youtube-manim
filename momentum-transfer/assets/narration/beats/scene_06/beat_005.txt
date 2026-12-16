@@ -1,0 +1,1 @@
+To keep the plate moving, you must keep pulling. Divide that force by the plate's area, and you get the shear stress: tau equals F over A.

@@ -1,0 +1,1 @@
+Transport phenomena reads the same law as a flow. Tau y x is the flux of x momentum moving in the y direction. The minus sign says momentum flows downhill: from fast layers to slow ones.

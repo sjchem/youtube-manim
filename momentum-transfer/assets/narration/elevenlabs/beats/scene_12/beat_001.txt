@@ -1,0 +1,1 @@
+[warm, conversational delivery] [curious] Think of a race between two clocks. One clock is how long the flow takes to travel one diameter: D over U. The other is how long viscosity needs to spread momentum across the pipe: D squared over nu.

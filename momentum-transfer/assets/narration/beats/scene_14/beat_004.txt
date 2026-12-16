@@ -1,0 +1,1 @@
+For our pipe, a pressure drop of sixteen kilopascals over one hundred metres means a wall stress of just four pascals, acting on a very large wall.

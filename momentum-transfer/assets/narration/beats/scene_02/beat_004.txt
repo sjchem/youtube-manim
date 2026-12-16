@@ -1,0 +1,1 @@
+We begin with three pillars of chemical engineering: momentum transfer, heat transfer and mass transfer. Episode one is momentum: how it moves through a fluid, and how it explains everything from viscosity to pressure drop.

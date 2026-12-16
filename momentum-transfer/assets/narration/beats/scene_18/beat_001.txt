@@ -1,0 +1,1 @@
+We started with a simple question: why does halving a pipe's diameter make the pressure drop sixteen times larger in our laminar example?

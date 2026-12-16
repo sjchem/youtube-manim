@@ -1,0 +1,1 @@
+Now the pipe. Right at a solid wall, the fluid does not slide: its average velocity there is zero. This is the no-slip condition.

@@ -1,0 +1,1 @@
+[warm, conversational delivery] The push on its two ends grows with its end area, with r squared. The drag on its curved side grows with its side area, with r. Balance them, and the shear stress grows in a straight line: zero at the centre, largest at the wall.

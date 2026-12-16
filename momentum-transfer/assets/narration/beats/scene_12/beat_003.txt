@@ -1,0 +1,1 @@
+In our process pipe, momentum spreads across in about one hundred seconds, while the liquid travels a diameter in a fifth of a second. The Reynolds number is five hundred. That's in the laminar range.

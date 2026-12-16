@@ -1,0 +1,1 @@
+Let's run water at one metre per second in the wider pipe, then halve the diameter at the same flow rate. The pressure drop rises about twenty-eight times for smooth pipes, or about thirty-three times for commercial steel. The steel roughness matters more in the narrower pipe.

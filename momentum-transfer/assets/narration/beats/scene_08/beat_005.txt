@@ -1,0 +1,1 @@
+Fluids that follow Newton's straight-line law, like water, air and most oils, are called Newtonian. Ketchup, paint and blood get thinner when sheared faster; cornstarch in water gets thicker. Those are non-Newtonian fluids, a story for another day.

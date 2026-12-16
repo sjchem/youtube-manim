@@ -1,0 +1,1 @@
+[warm, conversational delivery] Shear stress is proportional to the velocity gradient, and the constant is the viscosity, mu. [emphasized] This is Newton's law of viscosity.

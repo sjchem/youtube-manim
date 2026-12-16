@@ -1,0 +1,1 @@
+At a fixed flow rate, halving D makes U four times larger and U squared sixteen times. With L over D doubling too, the pressure drop grows like one over D to the fifth. If f stayed constant, halving the diameter would cost thirty-two times.

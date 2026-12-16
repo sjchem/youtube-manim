@@ -1,0 +1,1 @@
+[warm, conversational delivery] Imagine you are designing a pipeline for a chemical plant. A pump pushes a thick process liquid through one hundred metres of pipe, ten centimetres wide.

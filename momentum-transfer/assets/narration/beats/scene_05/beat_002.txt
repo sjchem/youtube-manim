@@ -1,0 +1,1 @@
+Watch one molecule drop from a fast layer. It arrives carrying extra forward momentum, and a few collisions share it with its new neighbours. A molecule rising from below brings a deficit.

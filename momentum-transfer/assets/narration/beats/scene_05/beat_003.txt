@@ -1,0 +1,1 @@
+Count the crossings at the middle line. Downward travellers carry more forward momentum than upward travellers. So forward momentum flows downward, from fast to slow, with no net flow of molecules at all.

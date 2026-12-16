@@ -1,0 +1,1 @@
+Now water at one metre per second in the same pipe. Viscosity would need ten thousand seconds, nearly three hours. The water crosses a diameter in a tenth of a second. The Reynolds number is one hundred thousand. That's in the turbulent range.

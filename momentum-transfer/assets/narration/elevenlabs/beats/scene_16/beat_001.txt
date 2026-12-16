@@ -1,0 +1,1 @@
+[warm, conversational delivery] [curious] What if the flow is turbulent? Engineers use the Darcy-Weisbach equation: the pressure drop is a friction factor f, times L over D, times rho U squared over two.

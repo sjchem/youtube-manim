@@ -1,0 +1,1 @@
+Divide viscosity by density, and you get the kinematic viscosity, nu. Its units are square metres per second: the units of a diffusivity. Nu tells you how fast momentum spreads.

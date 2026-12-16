@@ -1,0 +1,1 @@
+Many mechanics books drop that minus sign. They describe the same physics with a different sign convention.

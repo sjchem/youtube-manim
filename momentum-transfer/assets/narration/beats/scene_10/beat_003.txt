@@ -1,0 +1,1 @@
+Look across the pipe. At the wall, the fluid speed is zero. Move toward the centre and the speed rises to its peak. That is the parabolic velocity profile.

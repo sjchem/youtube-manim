@@ -1,0 +1,1 @@
+[warm, conversational delivery] Divide the spreading time by the travel time and you get the Reynolds number. A larger value means that diffusion has less time to smooth out disturbances as the fluid travels.

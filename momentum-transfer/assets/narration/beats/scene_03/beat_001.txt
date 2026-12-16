@@ -1,0 +1,1 @@
+First, what is being transferred? A moving lump of fluid has momentum: its mass times its velocity, p equals m v.
