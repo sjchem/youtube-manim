@@ -1,0 +1,1 @@
+Only odd harmonics, sizes one over n. That is the recipe for a square wave whose top step sits at pi over four.

@@ -1,0 +1,1 @@
+Last time, Taylor series built a curve from everything known at a single instant. Fourier works the other way: he uses one whole repeat of the pattern.

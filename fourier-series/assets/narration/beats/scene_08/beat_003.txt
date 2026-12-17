@@ -1,0 +1,1 @@
+That works because across and up are perpendicular: moving up never changes how far across you are.

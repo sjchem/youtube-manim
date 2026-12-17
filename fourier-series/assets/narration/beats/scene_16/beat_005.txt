@@ -1,0 +1,1 @@
+In one picture: a clock makes a sine wave. Lock and average finds each clock. Adding the clocks rebuilds the pattern. Odd sizes build a square. Slow clocks give shape, fast clocks give detail.

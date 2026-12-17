@@ -1,0 +1,1 @@
+Take an ordinary arrow, three across and two up. To find how far across it goes, drop it onto the across direction. You get three.

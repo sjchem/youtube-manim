@@ -1,0 +1,1 @@
+But a wave times itself is never negative, so its average is positive: one half.

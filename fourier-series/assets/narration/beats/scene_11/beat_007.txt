@@ -1,0 +1,1 @@
+Fourier looks at the whole cycle at once. Local knowledge, against global knowledge.

@@ -1,0 +1,1 @@
+That gives the textbook form, with a n and b n. To find b n, multiply by the matching sine, average, and double.

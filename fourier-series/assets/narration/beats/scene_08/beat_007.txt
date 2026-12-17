@@ -1,0 +1,1 @@
+Now test our sound. Against a two-times wave, the average is zero: no such ingredient. Against a three-times wave, it is one sixth, half of the hidden size, one third.

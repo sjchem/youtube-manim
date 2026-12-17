@@ -1,0 +1,1 @@
+JPEG uses a close cousin, the discrete cosine transform, on small eight by eight tiles. It keeps the fine waves only roughly, because your eye barely notices them.

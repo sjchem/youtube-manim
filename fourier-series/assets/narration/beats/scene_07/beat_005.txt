@@ -1,0 +1,1 @@
+Only the frozen clock looks the same in every snapshot, so it survives. The average lands right on its tip: size one third, starting angle zero.

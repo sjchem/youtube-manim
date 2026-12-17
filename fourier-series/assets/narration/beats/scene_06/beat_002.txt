@@ -1,0 +1,1 @@
+Now add a camera that turns at a speed we choose, and watch everything through it.

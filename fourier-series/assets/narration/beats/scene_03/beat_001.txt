@@ -1,0 +1,1 @@
+Start with the simplest motion there is: an arrow turning at a steady speed, like the hand of a clock.

@@ -1,0 +1,1 @@
+Around the ring, the temperature is a square wave. So it is made of the same odd harmonics we just built.

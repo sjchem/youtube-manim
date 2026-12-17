@@ -1,0 +1,1 @@
+Look at one spinning clock alone. Its snapshots spread evenly around a circle, so their average sits exactly at the centre.

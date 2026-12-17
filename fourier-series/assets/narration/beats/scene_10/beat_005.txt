@@ -1,0 +1,1 @@
+What happens right at the jump? Every sine is zero there, so the series lands on the midpoint, halfway between top and bottom.

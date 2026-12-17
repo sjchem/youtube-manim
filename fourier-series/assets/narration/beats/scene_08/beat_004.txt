@@ -1,0 +1,1 @@
+Waves have their own version: multiply two waves point by point, then average. Try a one-times wave against a three-times wave.

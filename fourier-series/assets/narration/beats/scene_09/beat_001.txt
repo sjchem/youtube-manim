@@ -1,0 +1,1 @@
+Now we can write the machine in symbols. The pattern is f of t, repeating every T seconds.

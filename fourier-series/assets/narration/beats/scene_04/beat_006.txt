@@ -1,0 +1,1 @@
+So adding waves is easy. The hard question is the reverse: given only the final wave, how do we find the clocks?

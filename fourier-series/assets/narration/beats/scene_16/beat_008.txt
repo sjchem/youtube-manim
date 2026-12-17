@@ -1,0 +1,1 @@
+Next time: what if the pattern never repeats? That leads to the Fourier transform. Thanks for watching Data Alchemist. Subscribe, and stay curious.

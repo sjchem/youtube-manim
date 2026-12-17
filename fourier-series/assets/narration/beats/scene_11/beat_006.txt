@@ -1,0 +1,1 @@
+Here is how Fourier differs from Taylor. Taylor, at the middle of a step, sees a perfectly flat line. Every derivative there is zero, so it never learns about the jump.

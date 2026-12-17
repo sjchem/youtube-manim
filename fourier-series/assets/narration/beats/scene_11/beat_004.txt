@@ -1,0 +1,1 @@
+This is the Gibbs phenomenon. Every finite sum overshoots. The ripple squeezes toward the jump, so at any point away from it, the series still settles on the square.
