@@ -1,0 +1,1 @@
+To turn degrees into energy, we need the calorimeter's heat capacity: the energy that warms it by one kelvin. Say it's eight kilojoules per kelvin.

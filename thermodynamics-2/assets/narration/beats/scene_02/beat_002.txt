@@ -1,0 +1,1 @@
+Now run a reaction inside a cylinder, under a free piston. The air above presses down with a steady pressure.

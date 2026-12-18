@@ -1,0 +1,1 @@
+[warm, conversational delivery] Enthalpy works the same way. It's a state function, so delta H depends only on the starting and final states, never on the route.

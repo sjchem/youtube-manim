@@ -1,0 +1,1 @@
+[warm, conversational delivery] So the heat we collect is not the whole change in internal energy. Some energy left as work: minus p delta V.

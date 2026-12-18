@@ -1,0 +1,1 @@
+[warm, conversational delivery] So for ideal gases, delta H equals delta U plus delta n g R T, where delta n g is gas moles of products minus reactants. Solids and liquids barely change volume, so for them the push is tiny.

@@ -1,0 +1,1 @@
+H equals U plus p V. At constant pressure, its change is delta U plus p delta V, exactly the heat we measured. So q p equals delta H.

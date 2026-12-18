@@ -1,0 +1,1 @@
+Its volume can't change. No piston, no expansion, so no pressure volume work. The energy can only leave as heat: q v equals delta U.

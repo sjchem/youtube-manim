@@ -1,0 +1,1 @@
+This is a Born Haber cycle: Hess's law for an ionic solid. Salt needn't form this way. The steps are just a route we can measure, between the same endpoints.

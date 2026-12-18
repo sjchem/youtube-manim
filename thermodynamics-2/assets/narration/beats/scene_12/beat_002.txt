@@ -1,0 +1,1 @@
+For chemistry, it's the elements in their reference states. Their standard enthalpy of formation is zero, by choice. For carbon, that's graphite.

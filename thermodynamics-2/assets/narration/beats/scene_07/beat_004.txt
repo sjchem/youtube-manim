@@ -1,0 +1,1 @@
+Now a coffee cup calorimeter: two nested foam cups, a reaction in solution, open to the air. The pressure stays at about one atmosphere, so q p equals delta H.
