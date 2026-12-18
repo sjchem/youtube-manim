@@ -1,0 +1,1 @@
+Something seems odd. The temperature stayed constant, so the ideal gas kept the same internal energy. Yet it did work.

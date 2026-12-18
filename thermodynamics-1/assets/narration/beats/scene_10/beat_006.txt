@@ -1,0 +1,1 @@
+An example. A gas expands from one litre to three litres against a steady one bar. Delta V is two litres.

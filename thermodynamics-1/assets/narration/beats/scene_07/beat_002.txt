@@ -1,0 +1,1 @@
+Watch one molecule hit the piston. If the piston stood still, it would bounce back at the same speed.

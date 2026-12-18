@@ -1,0 +1,1 @@
+Now insulate the cylinder, and push the piston in. Energy enters again, this time through a force moving the boundary. That transfer is called work, written w.

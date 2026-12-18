@@ -1,0 +1,1 @@
+Both can raise the internal energy. But here's the key idea. A system has internal energy. Heat and work only describe energy crossing the boundary, during a process.

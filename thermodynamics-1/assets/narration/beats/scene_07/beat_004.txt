@@ -1,0 +1,1 @@
+Faster. The moving piston hands it extra speed. Collisions then share that energy through the gas.

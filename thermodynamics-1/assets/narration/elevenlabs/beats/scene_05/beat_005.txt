@@ -1,0 +1,1 @@
+[warm, conversational delivery] But for a fixed amount of an ideal gas, there's a lovely simplification. U depends only on temperature. Warm it, and U rises. Bring it back to the same temperature, and U returns too.

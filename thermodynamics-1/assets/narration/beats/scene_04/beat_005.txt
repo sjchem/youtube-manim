@@ -1,0 +1,1 @@
+It does not include the motion of the whole cylinder. Slide it across the table, or lift it onto a shelf: U is unchanged.

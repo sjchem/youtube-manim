@@ -1,0 +1,1 @@
+Expansion makes delta V positive, so w is negative: energy leaves. Compression makes delta V negative, so w is positive.

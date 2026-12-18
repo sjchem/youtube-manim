@@ -1,0 +1,1 @@
+This is the first law of thermodynamics: energy conservation for a system. It doesn't say energy must stay inside. It says every change must be accounted for.

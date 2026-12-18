@@ -1,0 +1,1 @@
+Choose the system and its boundary. Heat moves energy because of a temperature difference. Work moves energy through a moving boundary. Internal energy records the change: delta U equals q plus w. Heat and work depend on the journey. Delta U depends only on the endpoints.
