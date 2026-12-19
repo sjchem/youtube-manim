@@ -1,0 +1,1 @@
+Take a box with two equal halves, and four gas molecules. Each molecule can be on the left, or on the right.

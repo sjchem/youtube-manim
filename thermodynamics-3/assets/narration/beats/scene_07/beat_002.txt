@@ -1,0 +1,1 @@
+Every state of one can pair with every state of the other. Together, ten times twenty: two hundred combinations. Counts multiply.

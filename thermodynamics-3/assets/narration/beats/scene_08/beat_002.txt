@@ -1,0 +1,1 @@
+But most systems trade energy with their surroundings. So we keep two accounts: the system, and everything around it. Delta S total is delta S system plus delta S surroundings.

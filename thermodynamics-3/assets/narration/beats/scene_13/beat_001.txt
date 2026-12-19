@@ -1,0 +1,1 @@
+Delta H and delta S can each be positive or negative, so there are four cases. Draw delta G against temperature: a line that starts at delta H, with a slope of minus delta S.

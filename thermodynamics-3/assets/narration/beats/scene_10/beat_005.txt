@@ -1,0 +1,1 @@
+Zero entropy doesn't mean frozen still. Quantum physics leaves a tiny zero point jiggle, even in the ground state.

@@ -1,0 +1,1 @@
+The second law: delta S total is greater than or equal to zero. It rises in every real, spontaneous change, and stays the same only in an ideal, reversible one.

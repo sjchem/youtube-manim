@@ -1,0 +1,1 @@
+Now we can state the second law. In an isolated system, a spontaneous change never lowers the entropy.

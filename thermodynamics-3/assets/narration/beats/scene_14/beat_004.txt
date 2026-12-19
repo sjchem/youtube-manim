@@ -1,0 +1,1 @@
+The slope at any moment is delta r G standard plus R T times the natural log of Q, where Q describes the mixture right now. At equilibrium, Q becomes K, so delta r G standard equals minus R T natural log K.

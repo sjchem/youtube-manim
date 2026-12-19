@@ -1,0 +1,1 @@
+So entropy gets a true zero. To find absolute entropy, we start near absolute zero and add up each bit of reversible heat divided by its temperature, including both melting and boiling.

@@ -1,0 +1,1 @@
+[warm, conversational delivery] So the total is delta S of the system, minus delta H over T. Now multiply that total by minus T.

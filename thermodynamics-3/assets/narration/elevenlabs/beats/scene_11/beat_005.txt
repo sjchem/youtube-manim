@@ -1,0 +1,1 @@
+[warm, conversational delivery] So total entropy up means Gibbs energy down. If delta G is negative, the change is favourable. If it's positive, the reverse is. At zero, the system is at equilibrium.

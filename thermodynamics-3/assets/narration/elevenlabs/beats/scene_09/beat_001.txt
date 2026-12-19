@@ -1,0 +1,1 @@
+[warm, conversational delivery] Back to the coffee. How much entropy does heat carry? When heat q flows in gently at temperature T, the entropy change is q over T, with T in kelvin.

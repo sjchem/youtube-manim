@@ -1,0 +1,1 @@
+S is entropy. Omega counts the microstates. And k B, the Boltzmann constant, about one point three eight times ten to the minus twenty-three joules per kelvin, turns a count into entropy.

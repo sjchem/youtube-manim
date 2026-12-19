@@ -1,0 +1,1 @@
+At first, the forward reaction runs downhill. But as B builds up, the mixture changes, and so does the push. Picture the Gibbs energy of the whole mixture as a valley.
