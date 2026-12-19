@@ -1,0 +1,1 @@
+Momentum is mass times velocity, so the rule gives a smallest velocity spread: h-bar over two m delta x.

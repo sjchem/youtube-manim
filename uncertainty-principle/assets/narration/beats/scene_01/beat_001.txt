@@ -1,0 +1,1 @@
+Last time, simple waves, added together, built a sharp square wave out of smooth curves.

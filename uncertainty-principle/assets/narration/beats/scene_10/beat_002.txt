@@ -1,0 +1,1 @@
+Delta x is the spread of positions: how wide the probability hill is. Delta p is the spread of momenta. Precisely, each is a standard deviation.

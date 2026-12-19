@@ -1,0 +1,1 @@
+Why? The slit pins down the electron's sideways position. A tighter pin needs more sideways wavenumbers, so more sideways momentum, so more directions.

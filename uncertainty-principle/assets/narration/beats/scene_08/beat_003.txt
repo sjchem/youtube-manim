@@ -1,0 +1,1 @@
+Predict: squeeze the packet to half its width. What happens on the right?

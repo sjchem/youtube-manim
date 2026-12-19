@@ -1,0 +1,1 @@
+A textbook example: an electron accelerated through one hundred volts has a wavelength of about zero point one two three nanometres, about the width of an atom.

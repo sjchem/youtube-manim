@@ -1,0 +1,1 @@
+Here is the electron's wave in full. At each place it is a little turning arrow, so along the line it draws a spiral.

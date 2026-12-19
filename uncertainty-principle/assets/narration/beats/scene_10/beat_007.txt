@@ -1,0 +1,1 @@
+So, our question: why can't an electron have a sharp position and a sharp momentum at once? Because localizing a wave needs a spread of wavenumbers, which means a spread of momenta.

@@ -1,0 +1,1 @@
+The Fourier series used separate frequencies to build patterns that repeat. A packet that never repeats needs a continuous spread of wavenumbers. That is the Fourier transform.

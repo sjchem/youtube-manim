@@ -1,0 +1,1 @@
+Prepare an electron in a smaller region, and its possible momenta spread out. Give it a sharper momentum, and its possible positions spread out.
