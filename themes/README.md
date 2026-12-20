@@ -134,3 +134,8 @@ plugin. Remove the shim if the upstream plugin is updated and imports cleanly.
 
 Themes are downloaded into `themes/iTerm2Themes` inside this folder, so each
 scene can reuse the same cached theme assets.
+
+## PsiField channel look
+
+`themes/psifield.py` provides the ink background, cyan wave strands, and gold
+accents for PsiField Physics documentaries. See the [Manim production guide](../.codex/skills/documentary-video/references/manim-production.md).

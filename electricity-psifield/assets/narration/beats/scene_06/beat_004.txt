@@ -1,0 +1,1 @@
+In many homes, the current reverses one hundred times a second. In a wire like ours, with a peak current of one amp, the average motion rocks about a quarter of a micrometre to either side.
