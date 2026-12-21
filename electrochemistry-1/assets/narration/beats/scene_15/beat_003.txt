@@ -1,0 +1,1 @@
+In an electrolytic cell, the anode is wired to the positive terminal of the supply, which pulls electrons out of it. The cathode is wired to the negative terminal, which pushes electrons in.

@@ -1,0 +1,1 @@
+Drawing two beakers, a wire and a bridge every time is slow. Chemists write the whole cell in one line.

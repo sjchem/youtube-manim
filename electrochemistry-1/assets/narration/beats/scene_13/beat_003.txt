@@ -1,0 +1,1 @@
+In this ideal cell, the supply must exceed one point one zero volts. Real cells need extra voltage to drive a useful current backward.

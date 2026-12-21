@@ -1,0 +1,1 @@
+It pushes back. Even a tiny imbalance builds a voltage that opposes the cell. The current falls to zero, and the bulb goes dark.

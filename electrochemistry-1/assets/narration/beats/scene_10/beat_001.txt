@@ -1,0 +1,1 @@
+So electric charge travels through a cell in two different ways. In a metal, some electrons are free to roam. They zigzag at random, but an electric field gives them a slow, steady drift. That's electronic conduction.

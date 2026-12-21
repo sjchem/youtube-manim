@@ -1,0 +1,1 @@
+Spontaneous tells us which way a reaction runs. It doesn't tell us how fast, or whether we capture any useful work.

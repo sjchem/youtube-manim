@@ -1,0 +1,1 @@
+A galvanic cell turns chemical energy into electrical work. An electrolytic cell uses electrical work to drive chemical change. In real solutions, other reactions can compete, but the idea is the same.

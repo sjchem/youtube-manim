@@ -1,0 +1,1 @@
+That's the rule. Delta G equals minus n F E. The minus sign tells us the chemistry loses Gibbs energy as the cell does electrical work. A positive cell voltage means a negative delta G.

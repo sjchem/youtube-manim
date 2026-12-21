@@ -1,0 +1,1 @@
+Swap the bulb for a voltmeter. Almost no current flows. Under standard conditions, it already reads one point one zero volts.

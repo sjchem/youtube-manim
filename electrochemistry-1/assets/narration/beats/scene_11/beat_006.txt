@@ -1,0 +1,1 @@
+Stack cells, and their voltages add. In eighteen hundred, Alessandro Volta piled up zinc and copper discs to make the first battery. Three Daniell cells in a row give three point three zero volts.

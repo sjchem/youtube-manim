@@ -1,0 +1,1 @@
+At each electrode surface, a chemical reaction hands the current from one kind to the other. Oxidation at the anode feeds electrons into the metal. Reduction at the cathode takes them out again. One continuous circuit.

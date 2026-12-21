@@ -1,0 +1,1 @@
+On the standard scale, copper sits at plus zero point three four volts, and zinc at minus zero point seven six. The gap is the cell potential. E cell equals E cathode minus E anode: one point one zero volts.

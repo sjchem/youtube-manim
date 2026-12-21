@@ -1,0 +1,1 @@
+[warm, conversational delivery] So a battery needs two paths: one for electrons, through the wire, and one for ions, through the inside. In your phone's battery, a thin porous separator soaked in electrolyte does the bridge's job. [pause] Cut either path, and the current stops.
