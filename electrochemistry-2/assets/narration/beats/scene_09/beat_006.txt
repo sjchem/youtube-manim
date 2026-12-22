@@ -1,0 +1,1 @@
+As the cell runs, Q climbs, and the voltage slowly falls. The reaction is losing its drive.

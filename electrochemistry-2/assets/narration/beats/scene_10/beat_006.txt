@@ -1,0 +1,1 @@
+E equals E standard, minus R T over n F, natural log Q. This is the Nernst equation. It ties a cell's voltage to temperature, to the electrons transferred, and to the mixture inside.

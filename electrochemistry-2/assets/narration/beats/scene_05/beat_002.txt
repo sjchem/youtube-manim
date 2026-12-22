@@ -1,0 +1,1 @@
+No. A voltmeter has two leads. It only ever measures a difference between two points.

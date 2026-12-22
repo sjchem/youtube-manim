@@ -1,0 +1,1 @@
+Every tenfold rise in Q lowers the voltage by about thirty millivolts. Every tenfold fall raises it.

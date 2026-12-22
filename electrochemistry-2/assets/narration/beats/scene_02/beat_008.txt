@@ -1,0 +1,1 @@
+Close the switch, and charge starts to move. Same voltage, but now there's a current, measured in coulombs per second.

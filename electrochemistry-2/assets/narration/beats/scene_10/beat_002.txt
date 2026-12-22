@@ -1,0 +1,1 @@
+Delta G equals delta G standard, plus R T times the natural log of Q. The first term is the standard drive. The second corrects it for the real mixture.

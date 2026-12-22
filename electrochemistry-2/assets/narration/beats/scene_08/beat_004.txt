@@ -1,0 +1,1 @@
+A reaction that moves n moles of electrons moves n F coulombs. Multiply by the voltage, coulombs times joules per coulomb, and you get joules: the maximum electrical work, drawn gently, with almost no current.

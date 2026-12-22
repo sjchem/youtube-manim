@@ -1,0 +1,1 @@
+Today we dive into the boundary between a metal and a liquid, build a scale for voltage, and discover the equation that predicts it: the Nernst equation. Welcome to Data Alchemist. Electrochemistry, part two.

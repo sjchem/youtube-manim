@@ -1,0 +1,1 @@
+Ships use this. Zinc blocks on a steel hull sit lower than iron, so the zinc corrodes instead of the ship. One warning: the scale shows which way a reaction wants to go, not how fast.

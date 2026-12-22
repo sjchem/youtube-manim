@@ -1,0 +1,1 @@
+Plot it for the Daniell cell, with n equal to two. When Q is one, its log is zero, and E is exactly the standard voltage.
