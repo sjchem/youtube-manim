@@ -1,0 +1,1 @@
+[warm, conversational delivery] Apply a voltage, and a current flows. Here the current is proportional to the voltage: V equals I R. Resistance, R, measures how strongly the box opposes the current.

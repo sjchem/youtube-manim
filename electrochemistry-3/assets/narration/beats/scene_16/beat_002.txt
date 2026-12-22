@@ -1,0 +1,1 @@
+In a battery, the electrolyte sets the internal resistance: two cells with the same voltage can deliver very different currents.

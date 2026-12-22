@@ -1,0 +1,1 @@
+Predict: make the box twice as long. What happens to the resistance?

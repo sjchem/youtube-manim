@@ -1,0 +1,1 @@
+Conductivity tells us how well a whole solution conducts. But a stronger solution has more ions, so of course it conducts better.

@@ -1,0 +1,1 @@
+Resistance and conductance belong to the apparatus. Conductivity belongs to the solution itself, at a given concentration and temperature.

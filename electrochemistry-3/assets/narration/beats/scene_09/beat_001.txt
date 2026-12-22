@@ -1,0 +1,1 @@
+In the lab, a conductivity probe does this job: two small parallel plates, dipped into the liquid.

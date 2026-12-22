@@ -1,0 +1,1 @@
+For ideal plates, it's l over A. Then kappa is simply the cell constant divided by the resistance.

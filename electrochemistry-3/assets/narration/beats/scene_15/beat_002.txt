@@ -1,0 +1,1 @@
+In a dilute solution, molar conductivity is roughly proportional to the fraction ionized. So alpha is about lambda m, divided by its limiting value.

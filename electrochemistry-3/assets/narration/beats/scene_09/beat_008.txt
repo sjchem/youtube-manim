@@ -1,0 +1,1 @@
+Real example: water quality. Ultrapure water reads about zero point zero five five microsiemens per centimetre. Seawater conducts about a million times better.

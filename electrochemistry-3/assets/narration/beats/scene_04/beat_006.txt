@@ -1,0 +1,1 @@
+So the current through a solution depends on two things: how many ions there are, and how easily each one moves.

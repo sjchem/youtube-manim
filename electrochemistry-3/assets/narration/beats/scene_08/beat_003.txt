@@ -1,0 +1,1 @@
+Flip resistivity too. Conductivity, kappa, is one over rho.

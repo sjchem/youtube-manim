@@ -1,0 +1,1 @@
+It's conductivity per mole of electrolyte. For our two solutions, it comes out exactly the same.

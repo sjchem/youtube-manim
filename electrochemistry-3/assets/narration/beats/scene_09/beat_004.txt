@@ -1,0 +1,1 @@
+To find the cell constant, we calibrate. Dip the probe in a standard potassium chloride solution of known conductivity: one point four zero eight millisiemens per centimetre. It reads seven hundred and ten ohms, so the cell constant is about one point zero zero per centimetre.
