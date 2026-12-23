@@ -1,0 +1,1 @@
+Double the current, and the line climbs twice as steeply. Its slope is the deposition rate: M I, over z F.

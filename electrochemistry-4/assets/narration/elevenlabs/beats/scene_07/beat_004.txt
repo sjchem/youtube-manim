@@ -1,0 +1,1 @@
+[warm, conversational delivery] No. Each electrode reaction has an energy barrier to climb, which costs extra voltage, called overpotential. And the electrolyte resists the current, which costs I times R.

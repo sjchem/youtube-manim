@@ -1,0 +1,1 @@
+For a smooth film, mass is density, times area, times thickness. So the thickness is the mass, over density times area.

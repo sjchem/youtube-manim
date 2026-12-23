@@ -1,0 +1,1 @@
+Current tells us how fast charge flows. One ampere means one coulomb every second: about six point two four times ten to the eighteen electrons, every second.
