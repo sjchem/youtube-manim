@@ -1,0 +1,1 @@
+That changes the force between the plates. For ideal parallel plates, if you halve the gap, the pressure grows sixteen times.

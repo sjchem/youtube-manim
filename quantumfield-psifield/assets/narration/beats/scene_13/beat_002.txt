@@ -1,0 +1,1 @@
+Picture a ball on top of a hill, inside a round valley. At the top, the field would be zero. But it can't stay there. It rolls down, and rests in the valley.

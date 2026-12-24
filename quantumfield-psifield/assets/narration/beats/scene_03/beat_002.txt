@@ -1,0 +1,1 @@
+Give every point its number, and you have a field. Here the value is temperature. The picture helps us see how it varies from place to place.
