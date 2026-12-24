@@ -1,0 +1,1 @@
+But a real cell has internal resistance, and current through it costs voltage: the terminal voltage is E minus I R.

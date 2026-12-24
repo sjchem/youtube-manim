@@ -1,0 +1,1 @@
+Both kinds give about one point five volts. A big D cell gives the same one point five volts as an AA, but holds about six times the charge: same chemistry, more material. And these primary cells aren't meant to be recharged.

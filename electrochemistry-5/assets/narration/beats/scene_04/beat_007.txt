@@ -1,0 +1,1 @@
+Careful: anode means oxidation, so anode and cathode swap when charging. That's why makers label the plates positive and negative: those never change.

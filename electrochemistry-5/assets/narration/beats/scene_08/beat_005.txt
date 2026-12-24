@@ -1,0 +1,1 @@
+Predict: how much energy? Multiply the charge by the voltage.

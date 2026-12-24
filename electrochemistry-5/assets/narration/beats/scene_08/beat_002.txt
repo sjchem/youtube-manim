@@ -1,0 +1,1 @@
+A hypothetical phone cell: three point seven volts, three thousand milliampere-hours. Volts are energy per charge; milliampere-hours are the charge itself.

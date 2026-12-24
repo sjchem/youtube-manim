@@ -1,0 +1,1 @@
+No. Both share one reversible voltage, one point two three volts. But part four's electrolyzer needed about one point eight three volts, and a fuel cell under load gives less: here, an illustrative zero point seven zero volts.

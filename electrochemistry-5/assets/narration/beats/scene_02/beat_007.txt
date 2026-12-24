@@ -1,0 +1,1 @@
+From part two, delta G equals minus n F E: free energy per charge sets the voltage, and the amount of reactant sets the capacity. Two different numbers: volts, and ampere-hours.

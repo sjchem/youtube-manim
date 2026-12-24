@@ -1,0 +1,1 @@
+Sometimes we don't stop electron transfer; we redirect it, so the metal we care about survives.
