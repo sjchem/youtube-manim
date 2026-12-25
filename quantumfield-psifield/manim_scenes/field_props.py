@@ -94,8 +94,8 @@ def sphere_grid(centre=(0.0, 0.0, 0.0), radius: float = 1.0, rows: int = 18, col
 
 
 def apple_point(theta: np.ndarray, phi: np.ndarray, fill: np.ndarray | float = 1.0) -> np.ndarray:
-    """Points of a unit apple: a sphere with a deep dimple on top, a shallow one below, wider shoulders."""
-    rho = 1 - 0.40 * np.exp(-(theta / 0.42) ** 2) - 0.16 * np.exp(-((np.pi - theta) / 0.38) ** 2)
+    """Points of a unit apple with a recessed crown, dimpled base, and wide shoulders."""
+    rho = 1 - 0.23 * np.exp(-(theta / 0.42) ** 2) - 0.16 * np.exp(-((np.pi - theta) / 0.38) ** 2)
     rho = rho * (1 + 0.018 * np.cos(5 * phi) * np.sin(theta / 2) ** 6) * fill
     wide = 1.06 + 0.09 * np.cos(theta)
     return np.stack([rho * np.sin(theta) * np.cos(phi) * wide, 0.96 * rho * np.cos(theta),
@@ -125,16 +125,20 @@ class Apple:
                                        rng.uniform(-span[1], span[1], dots)])
         self._delay = 0.55 * (self._cloud[:, 1] + 1) / 2 + 0.15 * rng.random(dots)
         self.skin = LitSurface(lambda: self.place(self._skin), color, bands=34)
-        s = np.linspace(0, 1, 14)
-        stem = np.column_stack([0.16 * s ** 2, 0.52 + 0.68 * s, 0.05 * np.sin(3 * s)])
+        # The crown pole is the dimple's floor. Use the same point for the
+        # skin and the stem, and attach the leaf to the stem before rotating.
+        crown = self._skin[0, 0]
+        along = np.linspace(0, 1, 25)
+        stem = crown + np.column_stack([0.11 * along**2, 0.50 * along, 0.04 * np.sin(np.pi * along)])
         self.stem = Tube(lambda: self.place(stem), cfg.STEM, width=11)
         self.stem.bias = 0.6
+        leaf_root = stem[18]
         u = np.linspace(0, np.pi, 12)
         blade = 0.62 * (1 - np.cos(u)) / 2
         lobe = 0.17 * np.sin(u)
-        lift = 0.10 * np.sin(u)
-        upper = np.column_stack([0.10 + blade, 0.98 + lift + 0.12 * blade, lobe])
-        lower = np.column_stack([0.10 + blade, 0.98 + lift + 0.12 * blade, -lobe])
+        lift = 0.10 * np.sin(u) + 0.12 * blade
+        upper = leaf_root + np.column_stack([blade, lift, lobe])
+        lower = leaf_root + np.column_stack([blade, lift, -lobe])
         outline = np.vstack([upper, lower[::-1]])
         self.leaf = Face(lambda: list(self.place(outline)), cfg.LEAF, opacity=0.95, edge_opacity=0.9)
         self.leaf.bias = 1.0
