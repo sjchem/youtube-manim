@@ -1,0 +1,1 @@
+Start with a line through the origin. At every point on it, apart from the origin itself, y divided by x is the slope. So y equals m x.

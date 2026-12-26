@@ -1,0 +1,1 @@
+But a drone can fly straight. Predict: how long is its path?

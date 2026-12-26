@@ -1,0 +1,1 @@
+Suppose you know one point on a line, two, two, and its slope, one half. Is that enough to draw it?

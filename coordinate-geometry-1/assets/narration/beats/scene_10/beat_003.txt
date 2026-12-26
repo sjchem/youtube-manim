@@ -1,0 +1,1 @@
+Now take two lines with different slopes. One half x, plus one. And minus two x, plus six. They must cross, exactly once.

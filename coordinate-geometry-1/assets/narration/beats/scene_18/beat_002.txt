@@ -1,0 +1,1 @@
+A sunset is a circle meeting a line. Let's hold the circle still, and move the line instead.

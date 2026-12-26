@@ -1,0 +1,1 @@
+Turn the pair as far as you like. Both slopes change, but their product stays at minus one.

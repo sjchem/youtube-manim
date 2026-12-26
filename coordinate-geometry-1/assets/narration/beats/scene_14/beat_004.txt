@@ -1,0 +1,1 @@
+So one equation sorts the whole page. This is how a game checks who is standing in a healing circle. It compares x squared plus y squared with r squared.

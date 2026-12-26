@@ -1,0 +1,1 @@
+Sixteen small tiles, and nine small tiles. Together, they fill the big square exactly. Twenty-five. So its side is five.

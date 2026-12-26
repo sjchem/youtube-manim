@@ -1,0 +1,1 @@
+It is simply the average of the two addresses. We call it the midpoint.

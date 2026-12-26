@@ -1,0 +1,1 @@
+There is a faster test, and you already have it: d, the shortest distance from the centre to the line.

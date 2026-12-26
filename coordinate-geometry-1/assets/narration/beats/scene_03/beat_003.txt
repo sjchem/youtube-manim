@@ -1,0 +1,1 @@
+A vertical line. Every point on it is exactly three steps across.

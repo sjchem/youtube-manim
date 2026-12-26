@@ -1,0 +1,1 @@
+Slide the target along the road, and watch the distance. It shrinks, and shrinks, and then it grows again.

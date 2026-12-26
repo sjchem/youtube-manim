@@ -1,0 +1,1 @@
+So the angle decides the slope. Rise over run is what trigonometry calls the tangent. m equals tan theta. Slope is direction, written as a number.

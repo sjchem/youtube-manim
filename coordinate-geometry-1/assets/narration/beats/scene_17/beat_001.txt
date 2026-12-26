@@ -1,0 +1,1 @@
+Here is a way to see many circles at once. Above every point, build a height of x squared plus y squared. We get a bowl.

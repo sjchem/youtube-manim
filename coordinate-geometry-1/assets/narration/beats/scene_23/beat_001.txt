@@ -1,0 +1,1 @@
+So let's put it all together. A line keeps its direction. A circle keeps its distance. Where they meet, both rules are true at once.

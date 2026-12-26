@@ -1,0 +1,1 @@
+If d is less than r, there are two crossings. If they are equal, one touch. If d is greater, no meeting at all.

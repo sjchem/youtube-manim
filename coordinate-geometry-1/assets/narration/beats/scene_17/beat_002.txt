@@ -1,0 +1,1 @@
+Fill it with water up to height nine. The shoreline is a circle of radius three.

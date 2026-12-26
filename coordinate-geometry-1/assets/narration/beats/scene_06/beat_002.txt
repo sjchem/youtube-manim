@@ -1,0 +1,1 @@
+Compare how much you climb with how far you move across. Rise, divided by run. That is the slope, and we write it m.

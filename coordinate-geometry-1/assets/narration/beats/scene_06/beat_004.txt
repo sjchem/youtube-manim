@@ -1,0 +1,1 @@
+But what if we pick two different points on the same line? Predict: does the slope change?

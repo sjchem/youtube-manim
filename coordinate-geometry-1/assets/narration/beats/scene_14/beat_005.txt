@@ -1,0 +1,1 @@
+And spin the circle. Nothing changes. A line that turns gets a new slope, but a circle has no favourite direction.

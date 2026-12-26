@@ -1,0 +1,1 @@
+Three knobs. h slides the circle sideways. k slides it up and down. And r changes its size.

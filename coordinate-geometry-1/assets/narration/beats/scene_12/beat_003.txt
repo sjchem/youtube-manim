@@ -1,0 +1,1 @@
+The shortest path meets the road at a right angle. Every other path is the long side of a right triangle.

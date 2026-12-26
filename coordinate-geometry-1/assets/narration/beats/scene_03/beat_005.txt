@@ -1,0 +1,1 @@
+Notice, nobody told the points to make a line. We only set a condition, and the shape appeared by itself.

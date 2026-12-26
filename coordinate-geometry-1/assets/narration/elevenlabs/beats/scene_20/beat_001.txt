@@ -1,0 +1,1 @@
+[warm, conversational delivery] Here is a delivery robot in a warehouse. It wants to drive in a straight line, past a round pillar. [pause] [curious] Will it hit?

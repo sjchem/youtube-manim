@@ -1,0 +1,1 @@
+So before you draw anything, the equation tells you what is there: a circle, a single point, or nothing at all.

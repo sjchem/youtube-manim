@@ -1,0 +1,1 @@
+So it could be anywhere on a circle. A second station draws a second circle, and now only two places are left.
