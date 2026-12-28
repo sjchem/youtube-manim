@@ -1,0 +1,1 @@
+Let's draw a field as a sheet, where height means strength. Most fields rest at zero. Stir one, and it ripples. Leave it alone, and it settles back to zero.
