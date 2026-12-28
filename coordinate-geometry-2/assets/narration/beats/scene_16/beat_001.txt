@@ -1,0 +1,1 @@
+Keep two fixed points. But now, instead of the sum, let's keep the difference the same.

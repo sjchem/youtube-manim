@@ -1,0 +1,1 @@
+Negative means an ellipse, or a circle. Zero means a parabola. Positive means a hyperbola.

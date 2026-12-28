@@ -1,0 +1,1 @@
+Remember the two pins and the loose string from part one? The pins are the foci. The two distances keep changing, but their sum never does.

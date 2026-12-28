@@ -1,0 +1,1 @@
+Two touching lines, from the same point, to the same ball. They are always equal. Move P anywhere you like, and they stay equal.

@@ -1,0 +1,1 @@
+Both parts can grow forever, as long as their difference stays one. The curve breaks open.

@@ -1,0 +1,1 @@
+So, zero for a circle. Below one, an ellipse. Exactly one, a parabola. Above one, a hyperbola. One number, four curves.

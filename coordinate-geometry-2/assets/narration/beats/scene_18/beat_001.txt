@@ -1,0 +1,1 @@
+Go back to the hyperbola with a equals three, and b equals four. Build a box around the centre, and draw its diagonals.

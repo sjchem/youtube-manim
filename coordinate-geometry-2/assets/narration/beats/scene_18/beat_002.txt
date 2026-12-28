@@ -1,0 +1,1 @@
+Now send a point out along the curve, and watch the gap between the curve and the line.

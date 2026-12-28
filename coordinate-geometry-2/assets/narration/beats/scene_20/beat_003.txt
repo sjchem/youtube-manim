@@ -1,0 +1,1 @@
+Square it, and collect the x squared terms. In front of them, we find one minus e squared.
