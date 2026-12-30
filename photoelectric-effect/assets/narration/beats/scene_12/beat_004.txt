@@ -1,0 +1,1 @@
+Now change the metal. The line moves sideways, because the price is different. But the slope stays exactly the same.

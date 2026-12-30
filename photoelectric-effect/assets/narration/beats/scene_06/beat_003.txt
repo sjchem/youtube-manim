@@ -1,0 +1,1 @@
+So the photocurrent grows in step with the brightness. A straight line.

@@ -1,0 +1,1 @@
+[warm, conversational delivery] Light falls on the first plate. Electrons fly out, and cross to the second plate. Then they return through a wire, and a meter counts them. We call that flow the photocurrent.

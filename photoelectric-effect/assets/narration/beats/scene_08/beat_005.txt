@@ -1,0 +1,1 @@
+Here is the graph from your textbook. Brighter light lifts the whole curve. But both curves begin at the same point: the stopping voltage.
