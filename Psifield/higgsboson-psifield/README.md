@@ -42,7 +42,7 @@ pip install -r requirements.txt     # the comments there list the system package
 python main.py list                 # scenes, start times, lengths
 ```
 
-The film imports the shared theme `../themes/psifield.py`, so keep the folder inside the repository. It uses Manim CE, not
+The film imports the shared theme `../../themes/psifield.py`, so keep the folder inside the repository. It uses Manim CE, not
 ManimGL, because that theme is CE-only. No Manim plugin is needed: the ocean, the energy landscape and the detector are
 computed surfaces, drawn by `manim_scenes/higgs_props.py`.
 

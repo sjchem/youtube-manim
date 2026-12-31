@@ -1,4 +1,4 @@
-# What Is the Higgs Boson, Really? — PsiField documentary
+# The Electron That Left Too Early — PsiField documentary
 # Python 3.10+; built and checked on Manim CE 0.22.1 (the repo's `youtube` pyenv env).
 #
 # System packages Manim needs, which pip cannot install:
@@ -7,9 +7,9 @@
 # On Debian/Ubuntu/WSL:
 #   sudo apt install ffmpeg libcairo2-dev libpango1.0-dev texlive texlive-latex-extra dvisvgm fonts-lato
 #
-# The PsiField theme in ../themes/psifield.py builds on manim-themes' Oceanic Next palette.
-# No Manim plugins are required: the field ocean, energy landscape, collider and detector are
-# drawn by manim_scenes/higgs_props.py from utils/physics_models.py, in the projected
+# The PsiField theme in ../../themes/psifield.py builds on manim-themes' Oceanic Next palette.
+# No Manim plugins are required: the Moon, the light, the metals and the machines are drawn by
+# manim_scenes/moon_props.py and photo_props.py from utils/physics_models.py, in the projected
 # 3D engine manim_scenes/stage3d.py.
 
 manim>=0.19,<0.23

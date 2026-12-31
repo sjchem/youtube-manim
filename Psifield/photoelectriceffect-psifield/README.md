@@ -45,7 +45,7 @@ pip install -r requirements.txt     # the comments there list the system package
 python main.py list                 # scenes, start times, lengths
 ```
 
-The film imports the shared theme `../themes/psifield.py`, so keep the folder inside the repository. It uses Manim CE, not ManimGL,
+The film imports the shared theme `../../themes/psifield.py`, so keep the folder inside the repository. It uses Manim CE, not ManimGL,
 because that theme is CE-only. No Manim plugin is needed.
 
 - `manim_scenes/stage3d.py` is the projected 3D engine.

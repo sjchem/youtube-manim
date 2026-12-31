@@ -49,7 +49,7 @@ portraits. The energy chapter shows field directions with three arrows.
 ## Why Manim CE, and the 3D approach
 
 The film uses Manim Community Edition 0.22 because the channel's shared theme
-(`../themes/psifield.py`) is written for CE. ManimGL was not used.
+(`../../themes/psifield.py`) is written for CE. ManimGL was not used.
 
 `ThreeDScene` was also not used. Its camera fights fixed-in-frame text, and its
 surfaces are slow. Instead, `manim_scenes/stage3d.py` projects 3D bodies
@@ -67,7 +67,7 @@ not used: the circuit, the fields and the crystals are computed from
 ```bash
 # system: ffmpeg, a LaTeX distribution with dvisvgm, cairo/pango headers, the Lato font
 pip install -r requirements.txt      # or use the repo's `youtube` pyenv env
-cd electricity-psifield
+cd Psifield/electricity-psifield
 python main.py list                  # scenes, lengths and film times
 python main.py chapters              # YouTube chapter markers
 ```

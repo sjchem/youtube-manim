@@ -1,4 +1,4 @@
-# What Is Electricity, Really? — PsiField documentary
+# What Is a Quantum Field Made Of? — PsiField documentary
 # Python 3.10+; built and checked on Manim CE 0.22.1 (the repo's `youtube` pyenv env).
 #
 # System packages Manim needs, which pip cannot install:
@@ -7,9 +7,9 @@
 # On Debian/Ubuntu/WSL:
 #   sudo apt install ffmpeg libcairo2-dev libpango1.0-dev texlive texlive-latex-extra dvisvgm fonts-lato
 #
-# The PsiField theme in ../themes/psifield.py builds on manim-themes' Oceanic Next palette.
-# No Manim plugins are required: the circuit, fields, crystals and quantum field sheets are
-# drawn by manim_scenes/electric_props.py from utils/physics_models.py, in the projected
+# The PsiField theme in ../../themes/psifield.py builds on manim-themes' Oceanic Next palette.
+# No Manim plugins are required: the apple, magnet, crystal and quantum field sheets are
+# drawn by manim_scenes/field_props.py from utils/physics_models.py, in the projected
 # 3D engine manim_scenes/stage3d.py.
 
 manim>=0.19,<0.23

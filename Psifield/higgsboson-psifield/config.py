@@ -1,9 +1,10 @@
-"""Project-wide settings for *What Is Electricity, Really?* (PsiField documentary).
+"""Project-wide settings for *What Is the Higgs Boson, Really?* (PsiField documentary).
 
-A general-audience documentary for PsiField (youtube.com/@PsiFieldPhysics).
-Central question: when you flip a light switch, what actually travels to the
-bulb? Answer (scene 12): the energy travels through the fields in the space
-around the wires; the electrons inside only crawl.
+A general-audience documentary for PsiField (youtube.com/@PsiFieldPhysics),
+remade from the earlier 37-minute higgs-boson film. The thread is a switch
+hidden in empty space: flip it and every atom in you comes apart. The central
+question, what is the Higgs boson, really?, is answered in scene 13: it is a
+ripple in the one field that is always on, and the proof that the field exists.
 
 Scene lengths are not typed here. They are derived from the narration
 (``narration.py``): each beat lasts as long as its words take to say at the
@@ -16,13 +17,14 @@ Importing this module also makes the repository root importable, so the shared
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
 from manim import config as manim_config
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-REPO_ROOT = PROJECT_ROOT.parent
+REPO_ROOT = PROJECT_ROOT.parents[1]
 
 for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
     if _path not in sys.path:
@@ -34,11 +36,11 @@ from themes.psifield import (PSIFIELD_BACKGROUND, PSIFIELD_CYAN, PSIFIELD_CYAN_B
 
 import narration  # noqa: E402
 
-PROJECT_TITLE = "What Is Electricity, Really?"
-VIDEO_SUBTITLE = "What actually travels when you flip a switch"
+PROJECT_TITLE = "What Is the Higgs Boson, Really?"
+VIDEO_SUBTITLE = "The switch in empty space"
 PROJECT_PART = "PsiField documentary"
-PROJECT_SLUG = "electricity-psifield"
-CENTRAL_QUESTION = "When you flip a light switch, what actually travels to the bulb?"
+PROJECT_SLUG = "higgsboson-psifield"
+CENTRAL_QUESTION = "What is the Higgs boson, really, and what does it have to do with you?"
 
 CHANNEL = "PsiField"
 CHANNEL_HANDLE = "@PsiFieldPhysics"
@@ -58,21 +60,26 @@ VIEW_SCALE = 1.08
 SAFE_WIDTH = 14.2
 SAFE_HEIGHT = 7.6
 
+# Parallel audits get a private media folder (see main.run_checks).
+if os.environ.get("PSIFIELD_MEDIA_DIR"):
+    manim_config.media_dir = os.environ["PSIFIELD_MEDIA_DIR"]
+
 # A true 16-by-9 logical canvas, not only a 16:9 pixel aspect ratio.
 manim_config.frame_width = FRAME_WIDTH
 manim_config.frame_height = FRAME_HEIGHT
 
 # PsiField palette. A colour always carries the same meaning across the film:
-#   electron blue  -> electrons and their motion (the crawl, the crowd, the waves)
-#   copper         -> copper metal and its ion cores (a material, not a meaning)
-#   purple         -> the electric field E (and the "push" racing round the circuit)
-#   teal           -> the magnetic field B
-#   gold           -> energy flow (the Poynting streams) and the bulb's light; Ψ notes
-#   orange         -> heat and the shaking lattice
-#   rose           -> positive charge (Franklin's +, surface charge, ions in 2D)
-#   white          -> the main equation or central object; titles
-#   green          -> a confirmed answer; red -> a misconception
-#   muted / gray   -> scaffolding: grids, guides
+#   purple         -> the Higgs field and the Higgs boson (the hero)
+#   electron blue  -> electrons, muons, taus; other fields that rest at zero
+#   light yellow   -> light, photons, the electric force
+#   coral          -> the weak force and its messengers W and Z
+#   rose           -> quarks, protons
+#   orange         -> gluons and the trapped energy inside a proton; heat
+#   teal           -> machines and measurement: the collider, detectors, data
+#   gold           -> brand accents and the ball that marks where the field sits
+#   white          -> the main equation or central object; titles; hottest part of a ripple
+#   green          -> a confirmed result; red -> a misconception or a broken equation
+#   muted / gray   -> scaffolding: grids, guides, neutrons
 BG = PSIFIELD_BACKGROUND
 PANEL = PSIFIELD_INK_2
 PANEL_2 = "#17223A"
@@ -92,34 +99,26 @@ CORAL = "#FF7A59"
 GRID = "#24425E"
 
 ELECTRON = "#5EC8F2"
+PHOTON = "#FFD54A"
+QUARK = ROSE
+GLUON = ORANGE
+HIGGS = PURPLE
+HIGGS_DEEP = "#5B3FD6"
+WEAK = CORAL
+MEASURE = TEAL
+NEUTRON = "#9FB0C4"
+PERSON = "#BFE3FF"
 STATE = CYAN
-POSITIVE = ROSE
-HOLE = ROSE
-E_FIELD = PURPLE
-B_FIELD = TEAL
 ENERGY = GOLD
-HEAT = ORANGE
-QUANTUM = PURPLE
 RESULT = GREEN
 VALID = GREEN
 WARNING = RED
 ANGLE = ROSE
 
 # Materials of the 3D props (not meanings: just things).
-COPPER = "#D9895B"
-COPPER_DARK = "#8A4B2A"
-ION = "#E0A26A"
 STEEL = "#8FA6B8"
-GLASS = "#BFE7FF"
-AMBER = "#F2A93B"
-ZINC = "#B8C4CC"
-INSULATOR = "#5E7CE2"
-RUBBER = "#3A4150"
-SILICON = "#7D93B2"
-DIAMOND = "#BFF3FF"
-FILAMENT = "#FFE6A8"
-SNAIL = "#C9A27A"
-MERCURY = "#C8D3DC"
+BOWLING = "#3C55B8"
+WOOD = "#D8B48A"
 
 FONT: dict[str, int] = {
     "hero": 76,
@@ -147,13 +146,14 @@ SCENE_DURATIONS: dict[str, float] = dict(narration.DURATIONS)
 
 # YouTube chapter markers: (first scene, title).
 YOUTUBE_CHAPTERS: list[tuple[str, str]] = [
-    ("01", "The light-switch mystery"),
-    ("03", "A spark of history"),
-    ("05", "The snail in the wire"),
-    ("07", "Inside the copper"),
-    ("11", "Where the energy really goes"),
-    ("14", "Colder and deeper"),
-    ("16", "Back to the switch"),
+    ("01", "The switch in empty space"),
+    ("03", "What is mass?"),
+    ("05", "The field that is always on"),
+    ("08", "Why is it switched on?"),
+    ("10", "Hitting empty space"),
+    ("13", "What the Higgs boson really is"),
+    ("15", "What nobody knows yet"),
+    ("16", "Leave it on"),
 ]
 
 RENDER: dict[str, object] = {
@@ -166,7 +166,7 @@ RENDER: dict[str, object] = {
     "master_resolution": "2560,1440",
 }
 
-SEED = 20261220
+SEED = 20261228
 
 
 def _restore_arc_defaults() -> None:

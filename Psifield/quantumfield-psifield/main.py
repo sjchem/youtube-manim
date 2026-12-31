@@ -1,4 +1,4 @@
-"""Command-line entry point for 'What Is the Higgs Boson, Really?' (PsiField documentary).
+"""Command-line entry point for 'What Is a Quantum Field Made Of?' (PsiField documentary).
 
 Examples:
     python main.py list                 # scene list with timestamps
@@ -8,23 +8,19 @@ Examples:
     python main.py preview all          # every scene as separate previews
     python main.py preview full         # the whole film at preview quality
     python main.py render               # the whole film at 1080p30
-    python main.py check [quick|timing|layout]  # model + spoken numbers + narration + timing + layout audits
+    python main.py check                # model + spoken numbers + narration + timing + layout audits
     python main.py export [--beats]     # narration scripts, ElevenLabs text and cue sheets
     python main.py audio-check          # recorded narration clips vs scene lengths
 """
 
 from __future__ import annotations
 
-import os
 import subprocess
 import sys
-import tempfile
-import time
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-REPO_ROOT = PROJECT_ROOT.parent
+REPO_ROOT = PROJECT_ROOT.parents[1]
 for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
     if _path not in sys.path:
         sys.path.insert(0, _path)
@@ -32,22 +28,26 @@ for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
 import config as cfg  # noqa: E402
 
 SCENE_MAP: dict[str, tuple[str, str, str]] = {
-    "scene_01": ("manim_scenes.scene_01_switch", "Scene01Switch", "A person of light on a violet ocean; the switch flips, the electrons stream away; something answers"),
+    "scene_01": ("manim_scenes.scene_01_apple", "Scene01Apple", "The apple turns, dissolves into dust, atom, quarks; a ripple on a dark sheet"),
     "scene_02": ("manim_scenes.scene_02_psifield", "Scene02PsiField", "Three quick glimpses of what is coming, then the PsiField title"),
-    "scene_03": ("manim_scenes.scene_03_mass", "Scene03Mass", "Two balls and one push in deep space; a dive to the electron; light always wins the race"),
-    "scene_04": ("manim_scenes.scene_04_theory", "Scene04Theory", "Four massless messengers; two turn out heavy; the equations break; 1964"),
-    "scene_05": ("manim_scenes.scene_05_always_on", "Scene05AlwaysOn", "Ordinary field sheets settle to zero; one stays high above it, everywhere"),
-    "scene_06": ("manim_scenes.scene_06_party", "Scene06Party", "A 3D crowd ignores a photon and swarms a star; then the honey myth is corrected"),
-    "scene_07": ("manim_scenes.scene_07_grip", "Scene07Grip", "Particles tied to the field by threads; a grape and a car; mass equals grip times field"),
-    "scene_08": ("manim_scenes.scene_08_valley", "Scene08Valley", "A pencil falls; a bowl becomes the Mexican hat; the field rolls into the valley"),
-    "scene_09": ("manim_scenes.scene_09_cooling", "Scene09Cooling", "Back to the fireball; the hill rises as the universe cools; masses switch on"),
-    "scene_10": ("manim_scenes.scene_10_collider", "Scene10Collider", "A fish in still water; the 27 km ring; two protons crash; energy becomes matter"),
-    "scene_11": ("manim_scenes.scene_11_detector", "Scene11Detector", "One in three billion; a 3D detector like an onion; two flashes of light"),
-    "scene_12": ("manim_scenes.scene_12_bump", "Scene12Bump", "Pairs sorted by mass; the bump grows; five sigma; Peter Higgs wipes his eyes"),
-    "scene_13": ("manim_scenes.scene_13_answer", "Scene13Answer", "The violet ocean struck: the ripple is the boson; the ball rocks in the valley; the bell"),
-    "scene_14": ("manim_scenes.scene_14_weight", "Scene14Weight", "A scale, a kilogram out of seventy, a proton full of energy, atoms that swell and fail"),
-    "scene_15": ("manim_scenes.scene_15_unknown", "Scene15Unknown", "Unexplained grips, dark matter, a deeper valley far away, two Higgs bosons at once"),
-    "scene_16": ("manim_scenes.scene_16_home", "Scene16Home", "The person on the violet ocean again, and the switch left on"),
+    "scene_03": ("manim_scenes.scene_03_numbers", "Scene03Numbers", "A room of glowing temperature points, then wind arrows; take away the air"),
+    "scene_04": ("manim_scenes.scene_04_lines", "Scene04Lines", "Magnets push across a gap; Faraday's lines and 3D iron filings"),
+    "scene_05": ("manim_scenes.scene_05_light", "Scene05Light", "A shaken charge launches a 3D light wave; the ether comes and goes"),
+    "scene_06": ("manim_scenes.scene_06_steps", "Scene06Steps", "Planck's glow; a swing and staircase; photons in lumps; E = hf"),
+    "scene_07": ("manim_scenes.scene_07_ripples", "Scene07Ripples", "One ripple is one electron; stadium wave; stripes built dot by dot"),
+    "scene_08": ("manim_scenes.scene_08_identical", "Scene08Identical", "Two different apples, two identical electrons; one note on a piano"),
+    "scene_09": ("manim_scenes.scene_09_solid", "Scene09Solid", "Light beams cross; electron ripples refuse; a fingertip meets the apple"),
+    "scene_10": ("manim_scenes.scene_10_mirror", "Scene10Mirror", "Dirac's mirror twin; a cloud chamber; ripples vanish into light"),
+    "scene_11": ("manim_scenes.scene_11_seventeen", "Scene11Seventeen", "Four particle families appear as 3D sheets, then their ripples share one space"),
+    "scene_12": ("manim_scenes.scene_12_talk", "Scene12Talk", "A shaken electron field sends light; protons collide; the Higgs ripple"),
+    "scene_13": ("manim_scenes.scene_13_higgs", "Scene13Higgs", "The hill and the valley; the link that gives the electron its mass"),
+    "scene_14": ("manim_scenes.scene_14_weight", "Scene14Weight", "A 3D proton and a 100-tile mass comparison; E = mc²"),
+    "scene_15": ("manim_scenes.scene_15_vacuum", "Scene15Vacuum", "Everything is taken away; simulated measurements show a spread in the vacuum"),
+    "scene_16": ("manim_scenes.scene_16_casimir", "Scene16Casimir", "Two plates squeezed together in nothing; the pressure climbs sixteenfold"),
+    "scene_17": ("manim_scenes.scene_17_answer", "Scene17Answer", "No known smaller parts; the North Pole and the limit of the evidence"),
+    "scene_18": ("manim_scenes.scene_18_phonon", "Scene18Phonon", "A smooth ripple turns out to be a crystal; the creature inside"),
+    "scene_19": ("manim_scenes.scene_19_deeper", "Scene19Deeper", "Gravity that will not join; strings; space woven from quantum links"),
+    "scene_20": ("manim_scenes.scene_20_home", "Scene20Home", "The apple as something the fields are doing; and so are you"),
 }
 
 
@@ -103,36 +103,24 @@ def list_chapters() -> None:
         print(f"{_stamp(starts[first])} {title}")
 
 
-def _run_check(slot: int, step: list[str]) -> tuple[list[str], int, str, float]:
-    """One audit in its own process and media folder, so parallel audits never share a TeX cache."""
-    media = Path(tempfile.gettempdir()) / "psifield_checks" / f"job_{slot:02d}"
-    media.mkdir(parents=True, exist_ok=True)
-    began = time.monotonic()
-    done = subprocess.run([sys.executable, *step], cwd=PROJECT_ROOT, check=False, capture_output=True, text=True,
-                          env={**os.environ, "PSIFIELD_MEDIA_DIR": str(media)})
-    return step, done.returncode, done.stdout + done.stderr, time.monotonic() - began
-
-
-def run_checks(only: list[str] | None = None) -> int:
-    """Every audit, up to four at a time. ``python main.py check quick|timing|layout`` runs one group."""
-    numbers = [key.removeprefix("scene_") for key in SCENE_MAP]
-    groups = {
-        "quick": [["-m", f"utils.{name}"] for name in ("math_utils", "physics_models", "higgs_data", "transform_cleanup_audit",
-                                                        "narration_audit")],
-        "timing": [["-m", "utils.timing_audit", *numbers[k::4], *fps] for fps in ([], ["--fps", "30"]) for k in range(4)]
-                  + [["-m", "utils.timing_audit", "--full"]],
-        "layout": [["-m", "utils.layout_audit", number, "--motion", "--safe-area"] for number in numbers],
-    }
-    steps = [step for name, group in groups.items() if not only or name in only for step in group]
-    failed = 0
-    with ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as pool:
-        for step, code, output, seconds in pool.map(lambda job: _run_check(*job), enumerate(steps)):
-            print(f"{'ok    ' if not code else 'FAILED'} {seconds:6.1f}s  python {' '.join(step)}", flush=True)
-            if code:
-                failed += 1
-                print(output[-4000:], flush=True)
-    print(f"{len(steps) - failed} of {len(steps)} checks passed")
-    return 1 if failed else 0
+def run_checks() -> int:
+    steps = [
+        ["-m", "utils.math_utils"],
+        ["-m", "utils.physics_models"],
+        ["-m", "utils.field_data"],
+        ["-m", "utils.transform_cleanup_audit"],
+        ["-m", "utils.narration_audit"],
+        ["-m", "utils.timing_audit"],
+        ["-m", "utils.timing_audit", "--fps", "30"],
+        ["-m", "utils.timing_audit", "--full"],
+        ["-m", "utils.layout_audit", "--motion", "--safe-area"],
+    ]
+    for step in steps:
+        print("▶ python", " ".join(step), flush=True)
+        code = subprocess.run([sys.executable, *step], cwd=PROJECT_ROOT, check=False).returncode
+        if code:
+            return code
+    return 0
 
 
 def main() -> int:
@@ -145,7 +133,7 @@ def main() -> int:
         list_chapters()
         return 0
     if command == "check":
-        return run_checks(sys.argv[2:])
+        return run_checks()
     if command == "export":
         return subprocess.run([sys.executable, "-m", "utils.narration_export", *args[1:]], cwd=PROJECT_ROOT,
                               check=False).returncode

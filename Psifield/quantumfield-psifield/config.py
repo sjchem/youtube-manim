@@ -23,7 +23,7 @@ from pathlib import Path
 from manim import config as manim_config
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-REPO_ROOT = PROJECT_ROOT.parent
+REPO_ROOT = PROJECT_ROOT.parents[1]
 
 for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
     if _path not in sys.path:

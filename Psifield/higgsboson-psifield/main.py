@@ -1,4 +1,4 @@
-"""Command-line entry point for 'The Electron That Left Too Early' (PsiField documentary).
+"""Command-line entry point for 'What Is the Higgs Boson, Really?' (PsiField documentary).
 
 Examples:
     python main.py list                 # scene list with timestamps
@@ -24,7 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-REPO_ROOT = PROJECT_ROOT.parent
+REPO_ROOT = PROJECT_ROOT.parents[1]
 for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
     if _path not in sys.path:
         sys.path.insert(0, _path)
@@ -32,22 +32,22 @@ for _path in (str(PROJECT_ROOT), str(REPO_ROOT)):
 import config as cfg  # noqa: E402
 
 SCENE_MAP: dict[str, tuple[str, str, str]] = {
-    "scene_01": ("manim_scenes.scene_01_dust", "Scene01Dust", "A robot on the Moon after sunset; a line of glowing dust; one grain, one electron, already gone"),
-    "scene_02": ("manim_scenes.scene_02_psifield", "Scene02PsiField", "Dust drifts into the PsiField title; three glimpses of what is coming"),
-    "scene_03": ("manim_scenes.scene_03_price", "Scene03Price", "A coin becomes atoms and a sea of electrons; one jumps and falls back; walls of different height"),
-    "scene_04": ("manim_scenes.scene_04_spark", "Scene04Spark", "Hertz's two sparks; a dark box, a pane of glass, a pane of quartz; a crack in the wave"),
-    "scene_05": ("manim_scenes.scene_05_wave", "Scene05Wave", "Sea waves wash over pebbles; 81 columns rise together toward a sheet of glass; half a year"),
-    "scene_06": ("manim_scenes.scene_06_brighter", "Scene06Brighter", "The photocell; more light, more electrons; two crowds race and their leaders tie"),
-    "scene_07": ("manim_scenes.scene_07_colour", "Scene07Colour", "Blinding red does nothing, faint violet works; a rainbow floor from which electrons leap"),
-    "scene_08": ("manim_scenes.scene_08_too_early", "Scene08TooEarly", "Flashes and electrons; a flight down a road of time from half a year to three billionths of a second"),
-    "scene_09": ("manim_scenes.scene_09_reckless", "Scene09Reckless", "Einstein in 1905; a stream of light breaks into drops; red and violet photons; E = h nu"),
-    "scene_10": ("manim_scenes.scene_10_machine_shop", "Scene10MachineShop", "Millikan's bulb: a wheel with three metals, a magnetic knife, a fresh shaving, a beam of light"),
-    "scene_11": ("manim_scenes.scene_11_line", "Scene11Line", "A hill of voltage; five hills for five colours; their tops lie on one straight line"),
-    "scene_12": ("manim_scenes.scene_12_answer", "Scene12Answer", "Wave and photon side by side; one column breaks through the sheet: the answer; Einstein's equation"),
-    "scene_13": ("manim_scenes.scene_13_prizes", "Scene13Prizes", "Two gold medals; Lenard's bitterness; a memory rewritten in 1950"),
-    "scene_14": ("manim_scenes.scene_14_light", "Scene14Light", "Single dots become stripes; one photon at a half mirror, one click"),
-    "scene_15": ("manim_scenes.scene_15_moon", "Scene15Moon", "A camera chip counts electrons; a solar panel; the eye; dust jumps under ultraviolet; an open question"),
-    "scene_16": ("manim_scenes.scene_16_last_clock", "Scene16LastClock", "Forty attoseconds; the Moon's horizon again; the electron was never too early"),
+    "scene_01": ("manim_scenes.scene_01_switch", "Scene01Switch", "A person of light on a violet ocean; the switch flips, the electrons stream away; something answers"),
+    "scene_02": ("manim_scenes.scene_02_psifield", "Scene02PsiField", "Three quick glimpses of what is coming, then the PsiField title"),
+    "scene_03": ("manim_scenes.scene_03_mass", "Scene03Mass", "Two balls and one push in deep space; a dive to the electron; light always wins the race"),
+    "scene_04": ("manim_scenes.scene_04_theory", "Scene04Theory", "Four massless messengers; two turn out heavy; the equations break; 1964"),
+    "scene_05": ("manim_scenes.scene_05_always_on", "Scene05AlwaysOn", "Ordinary field sheets settle to zero; one stays high above it, everywhere"),
+    "scene_06": ("manim_scenes.scene_06_party", "Scene06Party", "A 3D crowd ignores a photon and swarms a star; then the honey myth is corrected"),
+    "scene_07": ("manim_scenes.scene_07_grip", "Scene07Grip", "Particles tied to the field by threads; a grape and a car; mass equals grip times field"),
+    "scene_08": ("manim_scenes.scene_08_valley", "Scene08Valley", "A pencil falls; a bowl becomes the Mexican hat; the field rolls into the valley"),
+    "scene_09": ("manim_scenes.scene_09_cooling", "Scene09Cooling", "Back to the fireball; the hill rises as the universe cools; masses switch on"),
+    "scene_10": ("manim_scenes.scene_10_collider", "Scene10Collider", "A fish in still water; the 27 km ring; two protons crash; energy becomes matter"),
+    "scene_11": ("manim_scenes.scene_11_detector", "Scene11Detector", "One in three billion; a 3D detector like an onion; two flashes of light"),
+    "scene_12": ("manim_scenes.scene_12_bump", "Scene12Bump", "Pairs sorted by mass; the bump grows; five sigma; Peter Higgs wipes his eyes"),
+    "scene_13": ("manim_scenes.scene_13_answer", "Scene13Answer", "The violet ocean struck: the ripple is the boson; the ball rocks in the valley; the bell"),
+    "scene_14": ("manim_scenes.scene_14_weight", "Scene14Weight", "A scale, a kilogram out of seventy, a proton full of energy, atoms that swell and fail"),
+    "scene_15": ("manim_scenes.scene_15_unknown", "Scene15Unknown", "Unexplained grips, dark matter, a deeper valley far away, two Higgs bosons at once"),
+    "scene_16": ("manim_scenes.scene_16_home", "Scene16Home", "The person on the violet ocean again, and the switch left on"),
 }
 
 
@@ -109,7 +109,7 @@ def _run_check(slot: int, step: list[str]) -> tuple[list[str], int, str, float]:
     media.mkdir(parents=True, exist_ok=True)
     began = time.monotonic()
     done = subprocess.run([sys.executable, *step], cwd=PROJECT_ROOT, check=False, capture_output=True, text=True,
-                          env={**os.environ, "PSIFIELD_MEDIA_DIR": str(media), "PSIFIELD_PICTURE_WIDTH": "64"})
+                          env={**os.environ, "PSIFIELD_MEDIA_DIR": str(media)})
     return step, done.returncode, done.stdout + done.stderr, time.monotonic() - began
 
 
@@ -117,7 +117,7 @@ def run_checks(only: list[str] | None = None) -> int:
     """Every audit, up to four at a time. ``python main.py check quick|timing|layout`` runs one group."""
     numbers = [key.removeprefix("scene_") for key in SCENE_MAP]
     groups = {
-        "quick": [["-m", f"utils.{name}"] for name in ("math_utils", "physics_models", "photo_data", "moon_render", "visual_contract_audit", "transform_cleanup_audit",
+        "quick": [["-m", f"utils.{name}"] for name in ("math_utils", "physics_models", "higgs_data", "transform_cleanup_audit",
                                                         "narration_audit")],
         "timing": [["-m", "utils.timing_audit", *numbers[k::4], *fps] for fps in ([], ["--fps", "30"]) for k in range(4)]
                   + [["-m", "utils.timing_audit", "--full"]],

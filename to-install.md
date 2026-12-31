@@ -19,6 +19,10 @@ pip install manim
 
 for render of the project
 
-manim -pql "projects/Symmetry/scene 3.py" Transformations
+```bash
+cd Psifield/electricity-psifield
+pip install -r requirements.txt
+manim -pql manim_scenes/scene_01_switch.py Scene01Switch
+```
 
 Use -pqh for 1080p.
