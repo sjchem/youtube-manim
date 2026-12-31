@@ -1,0 +1,1 @@
+It doesn't need a field of its own. It's the electron field's other kind of ripple.

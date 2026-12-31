@@ -1,0 +1,1 @@
+Some fields carry more than a number. Wind has a strength and a direction, so we draw it with arrows.
