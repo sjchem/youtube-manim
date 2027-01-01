@@ -1,0 +1,1 @@
+This curve comes from absorption measurements. About six nanometres lies at the red end. About two nanometres, at the blue end. The emitted light is usually a little redder than the absorption peak, but it follows the same trend.

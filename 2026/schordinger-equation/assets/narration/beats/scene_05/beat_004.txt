@@ -1,0 +1,1 @@
+That is Schrödinger's equation. The fraction in front only sets the scale, using Planck's constant and the mass of the electron. And the minus sign is there because the top of a wave bends down.

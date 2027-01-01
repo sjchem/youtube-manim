@@ -1,0 +1,1 @@
+The simple box gets the direction right. But for the smallest dots, it exaggerates. One reason is that real walls are not perfect. The wave leaks out a little.

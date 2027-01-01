@@ -1,0 +1,1 @@
+Now look inside. Some blue light passes through the film. The dots absorb part of it and glow red and green. The liquid crystals control how much light gets through, and colour filters separate the three colours at each pixel.

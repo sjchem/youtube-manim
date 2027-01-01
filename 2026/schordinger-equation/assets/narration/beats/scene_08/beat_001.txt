@@ -1,0 +1,1 @@
+Now let's trap the electron between two perfect walls. That is the simplest model of a quantum dot. Your textbook calls it a particle in a box.
