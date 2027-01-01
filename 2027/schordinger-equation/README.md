@@ -66,8 +66,8 @@ and more energy means bluer light.
 ```bash
 # from the repository root
 pyenv activate youtube            # or any Python 3.10+ env with Manim CE 0.19–0.22
-pip install -r 2026/schordinger-equation/requirements.txt
-cd 2026/schordinger-equation
+pip install -r 2027/schordinger-equation/requirements.txt
+cd 2027/schordinger-equation
 ```
 
 System packages are listed at the top of [requirements.txt](requirements.txt).
