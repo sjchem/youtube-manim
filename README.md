@@ -8,7 +8,7 @@ Manim source for educational YouTube videos on mathematics, physics, and chemist
 | --- | --- |
 | [2027](2027) | Video projects from 2027, including [The Schrödinger Equation](2027/schordinger-equation/README.md). |
 | [2026](2026) | Video projects from 2026, including [The Photoelectric Effect](2026/photoelectric-effect/README.md), [Fourier Series](2026/fourier-series/README.md), and [Electrochemistry](2026/electrochemistry-1/README.md). |
-| [Psifield](Psifield) | PsiField documentaries on [electricity](Psifield/electricity-psifield/README.md), [the Higgs boson](Psifield/higgsboson-psifield/README.md), [the photoelectric effect](Psifield/photoelectriceffect-psifield/README.md), and [quantum fields](Psifield/quantumfield-psifield/README.md). |
+| [Psifield](Psifield) | PsiField documentaries on [electricity](Psifield/electricity-psifield/README.md), [the Higgs boson](Psifield/higgsboson-psifield/README.md), [the photoelectric effect](Psifield/photoelectriceffect-psifield/README.md), [quantum fields](Psifield/quantumfield-psifield/README.md), and [Schrödinger’s equation](Psifield/schordinger-equation-psifield/README.md). |
 | [themes](themes) | Shared palettes and backgrounds used by the projects. Keep each project inside the checkout so it can find this folder. |
 
 ## Install
